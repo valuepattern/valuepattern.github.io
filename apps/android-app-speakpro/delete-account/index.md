@@ -35,7 +35,7 @@ Email [support@valuepattern.com](mailto:support@valuepattern.com?subject=Delete%
 - Your sign-ins on every device.
 - The record of your Pro subscription (its plan, status and dates) and any Pro given to your account by our staff.
 
-Recordings are never stored on our server, so there are none to delete. Practice sessions and recordings kept on your phone are not touched; remove them in the app with **Delete everything on this phone**, or by uninstalling Stage Sensei.
+Recordings are never stored on our server, so there are none to delete. Speeches and recordings kept on your phone are not touched; remove them in the app with **Delete my speeches from this phone**, or by uninstalling Stage Sensei.
 
 ## What is kept
 

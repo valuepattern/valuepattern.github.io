@@ -199,8 +199,8 @@ In the app, under **Settings › Your data**:
   for your account right away, so a new install has nothing to bring back. Your account stays.
 - **Delete account** deletes your account and everything our server holds for it right away, and signs you out on
   every phone. It doesn't cancel a Pro subscription; cancel that in Google Play first.
-- **Delete everything on this phone** removes your sessions, recordings and settings from the phone. What our
-  server keeps stays there, so the app can bring your list of speeches back; to remove it there too, use
+- **Delete my speeches from this phone** removes your speeches and recordings from the phone. What our server
+  keeps stays there, so the app can bring your list of speeches back; to remove it there too, use
   **Delete my data on the server**.
 
 You can also delete your account without the app; see
