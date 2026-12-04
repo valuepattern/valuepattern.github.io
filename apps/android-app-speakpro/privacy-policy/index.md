@@ -7,7 +7,7 @@ permalink: /apps/android-app-speakpro/privacy-policy/
 
 # Privacy Policy for Stage Sensei
 
-**Effective date:** November 27, 2026  
+**Effective date:** December 3, 2026  
 **Publisher:** Value Pattern Labs  
 **App package:** `com.valuepattern.speakpro`  
 **Contact:** [support@valuepattern.com](mailto:support@valuepattern.com)
@@ -19,8 +19,10 @@ This policy explains exactly what is sent, who handles it, how long it is kept a
 ## The short version
 
 - To review a speech, Stage Sensei sends its recording to our server, which has it transcribed and assessed by OpenAI.
-- Our server never stores the recording. It keeps the transcript and the feedback for 90 days, then deletes them.
-- Your recordings and practice history stay on your phone, and are not included in Android backups.
+- Our server never stores the recording. It keeps the transcript, the feedback and the score for 90 days, then
+  deletes them.
+- Your recordings stay on your phone, and are not included in Android backups. When you sign in on a new install,
+  the app brings back the list of your speeches from the last 90 days, with their scores, from our server.
 - Unless you turn it off in Settings, the app sends Google Firebase usage statistics and crash reports. They never
   include your speeches, transcripts or recordings.
 - If you subscribe to Pro, Google Play handles the payment. We never see your card or payment details; we receive
@@ -39,7 +41,9 @@ You need an account to use Stage Sensei. You can create one in either of two way
 
 Each phone you sign in on gets its own sign-in session. We store a hash of the session token, the phone's model
 name (for example "Pixel 9"), whether the session was opened on a physical device, an emulator or one of Google's
-test devices, and when the session was last used. On your phone, the session token is encrypted with
+test devices, and when the session was last used. To recognize Google's test devices, our server compares the
+phone's IP address with the address ranges Google publishes for them; the address itself isn't stored. The account
+keeps the kind of device it was created on. On your phone, the session token is encrypted with
 a key kept in Android's secure key store.
 
 We also keep how many seconds of your recordings have been analyzed, so we can apply the free limit. This count
@@ -51,20 +55,22 @@ For our costs and spending limits, we keep a daily usage total for each account:
 were made, how many seconds of audio and how many tokens they used, and what they cost us. It holds no words from
 your speeches. It stays when you delete your data; when you delete your account, it is no longer linked to you.
 
-**Prevention of abuse.** To enforce the limits of the free tier and the daily usage limits, and to prevent misuse
+**Prevention of abuse.** To enforce the limits of the free tier and the monthly usage limits, and to prevent misuse
 of the service, we maintain a pseudonymous identifier derived from your Google account identifier or username, which
 cannot be used to recover either. We may suspend any account that we reasonably believe has been used in breach of our
 [Terms of Use](/apps/android-app-speakpro/terms/), and we record the fact of the suspension, its date and the reason
 for it. Upon deletion of your account, we retain the identifier, together with the amount of free analysis time
 used and the suspension status of the account, if any, for a period of one year, and we retain its association with
-the deleted account's daily usage totals for a period of two days. This information is used solely for the purposes
+the deleted account's daily usage totals until the end of the following calendar month at the latest. This information is used solely for the purposes
 described in this paragraph.
 
 **Device and app integrity.** When you create an account and each time a recording is submitted for analysis, the
 app requests an integrity verdict from Google Play, and our servers submit that verdict to Google for verification.
 The verdict indicates whether the request originates from an unmodified copy of Stage Sensei installed through Google Play
-on a device that passes Android's integrity checks. We record only whether the verification succeeded and, if it did
-not, the category of the failure, in our service logs, which are retained for a few days. We may decline requests
+on a device that passes Android's integrity checks. We record whether the verification succeeded and, if it did
+not, the category of the failure, in our service logs, which are retained for a few days. If the verification fails
+when an account is created, we also keep the category of the failure with the account, so that accounts made by
+Google's automated test devices don't count toward the limit on free accounts; it is deleted with the account. We may decline requests
 that fail verification.
 
 ## What happens when you practice
@@ -73,14 +79,17 @@ that fail verification.
 live word count during a speech uses Android's on-device speech recognition, so that audio is not sent anywhere.
 Recordings, transcripts, scores and history are stored in the app's private storage. They are excluded from Android
 cloud backup and from transfers to a new phone. You can have recordings deleted automatically after analysis in
-Settings.
+Settings. When you sign in, the app brings back from our server the list of your speeches from the last 90 days:
+each one's date, exercise, language, length, word count and score. Titles, transcripts, feedback and recordings
+are not brought back.
 
 **Sent for review.** When a speech is analyzed, the app sends our server:
 
 - the recording, as an audio file;
 - the transcript, with the time each word was spoken;
 - what the app measured, such as pace and pauses;
-- the exercise, topic or title, the speech's language and its length.
+- the exercise, topic or title, the speech's language and its length;
+- after the review, the score out of 100 the app worked out from the feedback.
 
 For a negotiation it sends each spoken turn, the scenario you chose and its difficulty.
 
@@ -92,12 +101,13 @@ takes, and is never written to our database or disks.
 **What our server keeps.** For each speech or negotiation it keeps:
 
 - the transcript, with word timings;
-- the topic, exercise and language;
+- the date, the topic, exercise and language, the speech's length and word count, and its score;
 - the feedback;
 - a record of each AI request: what was sent to the model and what it answered, how long it took and what it
   cost.
 
-We use these to run the service, to fix problems and to improve the feedback. Value Pattern staff can read them in
+We use these to run the service, to bring back your list of speeches on a new install, to fix problems and to
+improve the feedback. Value Pattern staff can read them in
 a private admin panel, which only allowlisted staff accounts can open, and every time staff open an account or a
 speech it is logged.
 
@@ -130,7 +140,7 @@ it off also deletes crash reports not yet sent.
 
 - **Usage statistics:** that you signed up or signed in (and whether with Google or a password), that a speech was
   started, finished and reviewed, its exercise and its length in broad ranges (such as "1 to 3 minutes"), that the
-  free minutes or the day's AI review ran out, that the Pro screen was shown and from where in the app, and that Pro
+  free minutes or the month's recording minutes ran out, that the Pro screen was shown and from where in the app, and that Pro
   was bought, with the plan and whether it began with a free trial. Firebase also records Google Play purchases on
   its own: the product, price and currency. Firebase adds an identifier for this installation of the app, the phone's model, Android
   version, language and country, the app's version, and which Google Play listing led to the install.
@@ -166,11 +176,11 @@ encrypted before they are stored, with a key that only our admin panel holds, so
 receives your speeches can't read them back. Passwords and session tokens are stored only
 as hashes. The database accepts only encrypted connections, and the server's own access is limited to reading and
 writing rows. The admin panel sits behind a separate sign-in that only Value Pattern staff can pass. To stop abuse,
-our server counts requests by IP address and username, and deletes those counts within a day.
+our server counts requests by IP address, username and account, and deletes those counts within a day.
 
 ## How long we keep data
 
-- **Transcripts, feedback and AI request records:** 90 days from the speech, then deleted automatically.
+- **Transcripts, feedback, scores and AI request records:** 90 days from the speech, then deleted automatically.
 - **Recordings:** never stored on our server. On your phone until you delete them.
 - **Your account:** until you delete it. A sign-in session ends after 180 days without use.
 - **Rate-limit counts:** up to one day.
@@ -185,11 +195,13 @@ our server counts requests by IP address and username, and deletes those counts 
 
 In the app, under **Settings › Your data**:
 
-- **Delete my data on the server** deletes every transcript, all feedback and every AI request record for your
-  account right away. Your account stays.
+- **Delete my data on the server** deletes every transcript, all feedback, every score and every AI request record
+  for your account right away, so a new install has nothing to bring back. Your account stays.
 - **Delete account** deletes your account and everything our server holds for it right away, and signs you out on
   every phone. It doesn't cancel a Pro subscription; cancel that in Google Play first.
-- **Delete everything on this phone** removes your sessions, recordings and settings from the phone.
+- **Delete everything on this phone** removes your sessions, recordings and settings from the phone. What our
+  server keeps stays there, so the app can bring your list of speeches back; to remove it there too, use
+  **Delete my data on the server**.
 
 You can also delete your account without the app; see
 [Delete your Stage Sensei account](/apps/android-app-speakpro/delete-account/).
