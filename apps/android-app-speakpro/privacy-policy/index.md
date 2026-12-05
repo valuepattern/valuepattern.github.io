@@ -7,7 +7,7 @@ permalink: /apps/android-app-speakpro/privacy-policy/
 
 # Privacy Policy for Stage Sensei
 
-**Effective date:** December 4, 2026  
+**Effective date:** December 5, 2026  
 **Publisher:** Value Pattern Labs  
 **App package:** `com.valuepattern.speakpro`  
 **Contact:** [support@valuepattern.com](mailto:support@valuepattern.com)
@@ -41,7 +41,7 @@ You need an account to use Stage Sensei. You can create one in either of two way
 
 Each phone you sign in on gets its own sign-in session. We store a hash of the session token, the phone's model
 name (for example "Pixel 9"), whether the session was opened on a physical device, an emulator or one of Google's
-test devices, and when the session was last used. To recognize Google's test devices, our server compares the
+test devices, the version of Stage Sensei it runs, and when the session was last used. To recognize Google's test devices, our server compares the
 phone's IP address with the address ranges Google publishes for them; the address itself isn't stored. The account
 keeps the kind of device it was created on. On your phone, the session token is encrypted with
 a key kept in Android's secure key store.
@@ -105,8 +105,8 @@ takes, and is never written to our database or disks.
 - the date, the topic, exercise and language, the speech's length and word count, and its score;
 - whether you marked it as a favorite;
 - the feedback;
-- a record of each AI request: what was sent to the model and what it answered, how long it took and what it
-  cost.
+- a record of each AI request: what was sent to the model and what it answered, how long it took, what it
+  cost and which version of the app sent it.
 
 We use these to run the service, to bring back your list of speeches on a new install, to fix problems and to
 improve the feedback. Value Pattern staff can read them in
@@ -229,7 +229,7 @@ protection terms.
 
 - **Microphone:** to record your speeches. It is used only while you practice.
 - **Google Play billing:** to buy Pro and restore a purchase.
-- **Internet and network state:** to send speeches for review, and to wait for a connection when you are offline.
+- **Internet and network state:** to send speeches for review and to know when the network is available.
 - **Keep the phone awake, and start after a restart:** so a review started just before you left the app, or
   before the phone restarted, can still finish.
 - **Vibration:** for the timing cues during a speech.
