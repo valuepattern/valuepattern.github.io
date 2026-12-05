@@ -7,7 +7,7 @@ permalink: /apps/android-app-speakpro/privacy-policy/
 
 # Privacy Policy for Stage Sensei
 
-**Effective date:** December 3, 2026  
+**Effective date:** December 4, 2026  
 **Publisher:** Value Pattern Labs  
 **App package:** `com.valuepattern.speakpro`  
 **Contact:** [support@valuepattern.com](mailto:support@valuepattern.com)
@@ -28,7 +28,7 @@ This policy explains exactly what is sent, who handles it, how long it is kept a
 - If you subscribe to Pro, Google Play handles the payment. We never see your card or payment details; we receive
   the subscription's status from Google so we can turn Pro on and off.
 - There are no ads, and we don't sell or share your data for advertising.
-- You can delete what our server holds, or your whole account, from the app at any time.
+- You can delete a single speech, everything our server holds, or your whole account, from the app at any time.
 
 ## Your account
 
@@ -80,8 +80,9 @@ live word count during a speech uses Android's on-device speech recognition, so 
 Recordings, transcripts, scores and history are stored in the app's private storage. They are excluded from Android
 cloud backup and from transfers to a new phone. You can have recordings deleted automatically after analysis in
 Settings. When you sign in, the app brings back from our server the list of your speeches from the last 90 days:
-each one's date, exercise, language, length, word count and score. Titles, transcripts, feedback and recordings
-are not brought back.
+each one's date, exercise, language, length, word count, score and whether you marked it as a favorite. Titles,
+transcripts, feedback and recordings are not brought back. Searching your speeches for words happens on the phone,
+in the transcripts stored there; nothing is sent.
 
 **Sent for review.** When a speech is analyzed, the app sends our server:
 
@@ -102,6 +103,7 @@ takes, and is never written to our database or disks.
 
 - the transcript, with word timings;
 - the date, the topic, exercise and language, the speech's length and word count, and its score;
+- whether you marked it as a favorite;
 - the feedback;
 - a record of each AI request: what was sent to the model and what it answered, how long it took and what it
   cost.
@@ -192,6 +194,9 @@ our server counts requests by IP address, username and account, and deletes thos
 - **Firebase usage statistics:** 2 months at Google. **Crash reports:** 90 days at Google.
 
 ## Your choices and rights
+
+In a speech's menu, **Delete speech** deletes that speech from your phone, with its recording, and its transcript,
+feedback, score and AI request records from our server, right away.
 
 In the app, under **Settings › Your data**:
 
