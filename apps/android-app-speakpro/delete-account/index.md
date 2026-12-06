@@ -30,7 +30,7 @@ Email [support@valuepattern.com](mailto:support@valuepattern.com?subject=Delete%
 ## What is deleted
 
 - Your account: your username and password hash, or your Google sign-in (email address and name).
-- The transcripts of your speeches and negotiations, their word timings, and the AI feedback on them.
+- Your speeches and negotiations: their transcripts, word timings and AI feedback, the reviews stored with your account, and your account's encryption key.
 - The record of AI requests made for your account.
 - Your sign-ins on every device.
 - The record of your Pro subscription (its plan, status and dates) and any Pro given to your account by our staff.
@@ -45,4 +45,4 @@ Nothing that identifies you:
 - Daily usage totals (how many AI requests were made and what they cost us), no longer linked to you.
 - Google Play keeps its own record of your purchases under Google's policies.
 
-Transcripts and feedback are deleted automatically 90 days after a speech even if you keep your account.
+If you keep your account, your speeches' reviews (transcripts and feedback) stay with it, encrypted with your account's own key, so a new install can bring them back; deleting the account deletes them and the key. The admin panel's separate copy of transcripts and the AI request records are deleted automatically 90 days after they were made.
