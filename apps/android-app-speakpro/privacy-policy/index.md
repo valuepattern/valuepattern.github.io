@@ -7,7 +7,7 @@ permalink: /apps/android-app-speakpro/privacy-policy/
 
 # Privacy Policy for Stage Sensei
 
-**Effective date:** December 5, 2026  
+**Effective date:** December 7, 2026  
 **Publisher:** Value Pattern Labs  
 **App package:** `com.valuepattern.speakpro`  
 **Contact:** [support@valuepattern.com](mailto:support@valuepattern.com)
@@ -29,6 +29,8 @@ This policy explains exactly what is sent, who handles it, how long it is kept a
   include your speeches, transcripts or recordings.
 - If you subscribe to Pro, Google Play handles the payment. We never see your card or payment details; we receive
   the subscription's status from Google so we can turn Pro on and off.
+- If you sign up with your email address, we email you a one-time code through our email provider, Resend, to confirm
+  the address is yours. An email account and a Google account with the same address are one account.
 - There are no ads, and we don't sell or share your data for advertising.
 - You can delete a single speech, everything our server holds, or your whole account, from the app at any time.
 
@@ -38,8 +40,23 @@ You need an account to use Stage Sensei. You can create one in either of two way
 
 - **With Google.** We receive your Google account's ID, email address, name, and whether Google has verified the
   email address. We never see your Google password.
-- **With a username and password.** We store the username and a one-way hash of the password (argon2id). We can't
-  read your password.
+- **With your email address and a password.** We store the email address as you typed it, when it was confirmed, and
+  a one-way hash of the password (argon2id). We can't read your password. Accounts created earlier with a username
+  instead of an email address keep working; for those we store the username and the password's hash.
+
+**Email codes.** To create an account with your email address, or to set a new password, we email a 6-digit code to
+that address. We store only a keyed hash of the code, with the address and when it expires; it works once, for 15
+minutes, and is deleted when it is used or within a day after it expires. The email holds the code and, if the address
+already has an account made with Google, says so; it never includes your name or anything from your speeches. If
+someone tries to sign up with an address that already has an account, that address gets a short notice
+instead of a code.
+
+**One account per address.** If the email address you sign up with is the verified email address of an existing
+Stage Sensei account made with Google, the password is added to that account instead of creating a second one, once
+you enter the code we email you. Likewise, if you first sign in with Google and Google reports a verified email
+address that already has a Stage Sensei account with a password, you are signed in to that account. Either way you
+can then use both ways to sign in. For Gmail addresses, we treat addresses that differ only by dots, a "+" suffix or
+"googlemail.com" as the same address, because Gmail delivers them to the same inbox.
 
 Each phone you sign in on gets its own sign-in session. We store a hash of the session token, the phone's model
 name (for example "Pixel 9"), whether the session was opened on a physical device, an emulator or one of Google's
@@ -58,8 +75,9 @@ were made, how many seconds of audio and how many tokens they used, and what the
 your speeches. It stays when you delete your data; when you delete your account, it is no longer linked to you.
 
 **Prevention of abuse.** To enforce the limits of the free tier and the monthly usage limits, and to prevent misuse
-of the service, we maintain a pseudonymous identifier derived from your Google account identifier or username, which
-cannot be used to recover either. We may suspend any account that we reasonably believe has been used in breach of our
+of the service, we maintain a pseudonymous identifier derived from your Google account identifier, email address or
+username, which cannot be used to recover any of them. For an email address, it is derived from the address without
+letter case, a "+" suffix or, for Gmail, dots, so that variants of one address count as one person. We may suspend any account that we reasonably believe has been used in breach of our
 [Terms of Use](/apps/android-app-speakpro/terms/), and we record the fact of the suspension, its date and the reason
 for it. Upon deletion of your account, we retain the identifier, together with the amount of free analysis time
 used and the suspension status of the account, if any, for a period of one year, and we retain its association with
@@ -115,7 +133,8 @@ takes, and is never written to our database or disks.
 We use these to run the service, to bring back your speeches on a new install, to fix problems and to improve the
 feedback. Value Pattern staff can read the 90-day transcript copies and AI request records in a private admin panel,
 which only allowlisted staff accounts can open, and every time staff open an account or a speech it is logged. The
-admin panel can't open the reviews stored with your account.
+admin panel can't open the reviews stored with your account. The admin panel shows each account's email address or
+username, so staff can answer support requests.
 
 ## Pro subscription and payments
 
@@ -168,6 +187,9 @@ We use these service providers to run Stage Sensei, and only for that purpose:
 - **Cloudflare.** It runs our server. Like any web host, it handles your phone's IP address and request details
   to deliver requests and protect against attacks. Its request logs are kept for a few days.
 - **Render.** It hosts our database, which holds your account, transcripts and feedback, in Ohio, United States.
+- **Resend.** It sends the emails with your sign-up or password codes. It receives your email address and the email's
+  text (the code), and sends them through Amazon Web Services in the United States. Resend keeps a copy of each email
+  it sent, and whether it was delivered, for 30 days.
 - **Google.** It provides Sign in with Google, if you choose it; Google Play, which sells and bills the Pro
   subscription and tells our server its status; Google Play Integrity, which verifies that requests come from Stage Sensei
   as installed through Google Play; and Firebase's usage statistics and crash reports, unless you turn
@@ -185,7 +207,8 @@ account deletes the key, so copies in backups can't be read either. The 90-day t
 records are encrypted with a different key, which only our admin panel holds. Passwords and session tokens are stored only
 as hashes. The database accepts only encrypted connections, and the server's own access is limited to reading and
 writing rows. The admin panel sits behind a separate sign-in that only Value Pattern staff can pass. To stop abuse,
-our server counts requests by IP address, username and account, and deletes those counts within a day.
+our server counts requests by IP address, email address, username and account, and deletes those counts within a
+day.
 
 ## How long we keep data
 
@@ -195,6 +218,8 @@ our server counts requests by IP address, username and account, and deletes thos
   deleted automatically.
 - **Recordings:** never stored on our server. On your phone until you delete them.
 - **Your account:** until you delete it. A sign-in session ends after 180 days without use.
+- **Email codes:** until used, or up to one day after they expire (15 minutes after they are sent). **Copies of the
+  emails at Resend:** 30 days.
 - **Rate-limit counts:** up to one day.
 - **Daily usage totals:** linked to your account until you delete it, then kept without it.
 - **Pro subscription records:** while you have your account; deleted with it. Google Play keeps its own records of

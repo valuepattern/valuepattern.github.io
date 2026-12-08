@@ -25,11 +25,11 @@ To keep your account but remove what our server holds, tap **Delete my data on t
 
 ## Without the app
 
-Email [support@valuepattern.com](mailto:support@valuepattern.com?subject=Delete%20my%20Stage%20Sensei%20account) from the address you signed in with, or include your Stage Sensei username. We confirm the request and delete the account within 7 days.
+Email [support@valuepattern.com](mailto:support@valuepattern.com?subject=Delete%20my%20Stage%20Sensei%20account) from the address you signed in with, or include your Stage Sensei username if you use one. We confirm the request and delete the account within 7 days.
 
 ## What is deleted
 
-- Your account: your username and password hash, or your Google sign-in (email address and name).
+- Your account: your email address or username and your password hash, and your Google sign-in (email address and name), whichever you use.
 - Your speeches and negotiations: their transcripts, word timings and AI feedback, the reviews stored with your account, and your account's encryption key.
 - The record of AI requests made for your account.
 - Your sign-ins on every device.
@@ -41,7 +41,7 @@ Recordings are never stored on our server, so there are none to delete. Speeches
 
 Nothing that identifies you:
 
-- A code computed from your Google account ID or username with a secret key, which can't be turned back into either, with how many free seconds of recording you had used. It is kept for one year, so deleting an account and signing up again doesn't reset the free minutes.
+- A code computed from your Google account ID, email address or username with a secret key, which can't be turned back into any of them, with how many free seconds of recording you had used. It is kept for one year, so deleting an account and signing up again doesn't reset the free minutes.
 - Daily usage totals (how many AI requests were made and what they cost us), no longer linked to you.
 - Google Play keeps its own record of your purchases under Google's policies.
 
