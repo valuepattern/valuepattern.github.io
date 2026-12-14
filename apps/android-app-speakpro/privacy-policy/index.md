@@ -1,20 +1,21 @@
 ---
 layout: default
 title: Stage Sensei Privacy Policy
-description: Privacy Policy for the Stage Sensei Android app published by Value Pattern Labs.
+description: Privacy Policy for the Stage Sensei apps for Android and iPhone, published by Value Pattern Labs.
 permalink: /apps/android-app-speakpro/privacy-policy/
 ---
 
 # Privacy Policy for Stage Sensei
 
-**Effective date:** December 7, 2026  
+**Effective date:** December 13, 2026  
 **Publisher:** Value Pattern Labs  
-**App package:** `com.valuepattern.speakpro`  
+**App:** `com.valuepattern.speakpro` on Google Play (Android) and the App Store (iPhone)  
 **Contact:** [support@valuepattern.com](mailto:support@valuepattern.com)
 
-Stage Sensei helps you practice public speaking and negotiation. You record yourself, and the app gives you feedback
+Stage Sensei helps you practice public speaking and negotiation, on Android and on iPhone. You record yourself, and the app gives you feedback
 on how you spoke and what you said. Some of that feedback comes from AI, which means your speech leaves your phone.
-This policy explains exactly what is sent, who handles it, how long it is kept and how to delete it.
+This policy explains exactly what is sent, who handles it, how long it is kept and how to delete it. Where the two
+apps differ, it says which is which.
 
 ## The short version
 
@@ -23,12 +24,13 @@ This policy explains exactly what is sent, who handles it, how long it is kept a
   encrypted with a key that belongs to your account alone, until you delete the speech, your data or your account.
   When you sign in on a new install or a new phone, the app brings your speeches back from our server, with their
   transcripts and feedback.
-- Your recordings stay on your phone, and are not included in Android backups. A recording can't be played on another
+- Your recordings stay on your phone, and are not included in Android or iCloud backups. A recording can't be played on another
   phone or after a reinstall.
 - Unless you turn it off in Settings, the app sends Google Firebase usage statistics and crash reports. They never
   include your speeches, transcripts or recordings.
-- If you subscribe to Pro, Google Play handles the payment. We never see your card or payment details; we receive
-  the subscription's status from Google so we can turn Pro on and off.
+- If you subscribe to Pro, Google Play (on Android) or the App Store (on iPhone) handles the payment. We never see
+  your card or payment details; we receive the subscription's status from Google or Apple so we can turn Pro on and
+  off.
 - If you sign up with your email address, we email you a one-time code through our email provider, Resend, to confirm
   the address is yours. An email account and a Google account with the same address are one account.
 - There are no ads, and we don't sell or share your data for advertising.
@@ -36,10 +38,17 @@ This policy explains exactly what is sent, who handles it, how long it is kept a
 
 ## Your account
 
-You need an account to use Stage Sensei. You can create one in either of two ways:
+On Android you need an account to use Stage Sensei; on iPhone, only for AI reviews. You can create one in any of
+these ways:
 
 - **With Google.** We receive your Google account's ID, email address, name, and whether Google has verified the
   email address. We never see your Google password.
+- **With Apple (iPhone).** We receive the ID Apple gives your account for Stage Sensei, the email address Apple
+  shares (your own, or a private relay address if you chose Hide My Email) and whether it is a relay address. Apple
+  may also share your name; we don't store it. We keep a token from Apple, encrypted, only to tell Apple to end
+  Stage Sensei's access when you delete your account. Apple tells our server when you turn email forwarding on or
+  off, stop using Sign in with Apple with Stage Sensei, or delete your Apple Account: we update the address, or sign
+  you out on every phone and, for a deleted Apple Account, unlink it from your Stage Sensei account.
 - **With your email address and a password.** We store the email address as you typed it, when it was confirmed, and
   a one-way hash of the password (argon2id). We can't read your password. Accounts created earlier with a username
   instead of an email address keep working; for those we store the username and the password's hash.
@@ -55,15 +64,17 @@ instead of a code.
 Stage Sensei account made with Google, the password is added to that account instead of creating a second one, once
 you enter the code we email you. Likewise, if you first sign in with Google and Google reports a verified email
 address that already has a Stage Sensei account with a password, you are signed in to that account. Either way you
-can then use both ways to sign in. For Gmail addresses, we treat addresses that differ only by dots, a "+" suffix or
+can then use both ways to sign in. Signing in with Apple joins an existing account the same way, but only when Apple
+shares your own verified address, not a private relay address. For Gmail addresses, we treat addresses that differ only by dots, a "+" suffix or
 "googlemail.com" as the same address, because Gmail delivers them to the same inbox.
 
 Each phone you sign in on gets its own sign-in session. We store a hash of the session token, the phone's model
-name (for example "Pixel 9"), whether the session was opened on a physical device, an emulator or one of Google's
-test devices, the version of Stage Sensei it runs, and when the session was last used. To recognize Google's test devices, our server compares the
+name (for example "Pixel 9" or "iPhone18,2"), whether the session was opened on a physical device, an emulator or
+Simulator, or one of Google's test devices, the version of Stage Sensei it runs, and when the session was last used. To recognize Google's test devices, our server compares the
 phone's IP address with the address ranges Google publishes for them; the address itself isn't stored. The account
-keeps the kind of device it was created on. On your phone, the session token is encrypted with
-a key kept in Android's secure key store.
+keeps the kind of device it was created on. On Android, the session token is encrypted with
+a key kept in Android's secure key store; on iPhone, it is kept in the iPhone's Keychain, only on that phone and not in
+iCloud.
 
 We also keep how many seconds of your recordings have been analyzed, so we can apply the free limit. This count
 stays with the account even if you delete your speeches. Whether you have Pro is worked out from your Google Play
@@ -75,7 +86,7 @@ were made, how many seconds of audio and how many tokens they used, and what the
 your speeches. It stays when you delete your data; when you delete your account, it is no longer linked to you.
 
 **Prevention of abuse.** To enforce the limits of the free tier and the monthly usage limits, and to prevent misuse
-of the service, we maintain a pseudonymous identifier derived from your Google account identifier, email address or
+of the service, we maintain a pseudonymous identifier derived from your Google or Apple account identifier, email address or
 username, which cannot be used to recover any of them. For an email address, it is derived from the address without
 letter case, a "+" suffix or, for Gmail, dots, so that variants of one address count as one person. We may suspend any account that we reasonably believe has been used in breach of our
 [Terms of Use](/apps/android-app-speakpro/terms/), and we record the fact of the suspension, its date and the reason
@@ -84,8 +95,8 @@ used and the suspension status of the account, if any, for a period of one year,
 the deleted account's daily usage totals until the end of the following calendar month at the latest. This information is used solely for the purposes
 described in this paragraph.
 
-**Device and app integrity.** When you create an account and each time a recording is submitted for analysis, the
-app requests an integrity verdict from Google Play, and our servers submit that verdict to Google for verification.
+**Device and app integrity.** On Android, when you create an account and each time a recording is submitted for
+analysis, the app requests an integrity verdict from Google Play, and our servers submit that verdict to Google for verification.
 The verdict indicates whether the request originates from an unmodified copy of Stage Sensei installed through Google Play
 on a device that passes Android's integrity checks. We record whether the verification succeeded and, if it did
 not, the category of the failure, in our service logs, which are retained for a few days. If the verification fails
@@ -93,12 +104,21 @@ when an account is created, we also keep the category of the failure with the ac
 Google's automated test devices don't count toward the limit on free accounts; it is deleted with the account. We may decline requests
 that fail verification.
 
+On iPhone, the app uses Apple's App Attest instead: when you create an account and each time a recording is submitted
+for analysis, it proves to our server that the request comes from an unmodified copy of Stage Sensei on a genuine
+Apple device. Our server keeps the key App Attest made for that installation of the app (its public part, a counter,
+Apple's receipt, and when it was first and last used), and which key created each account, so the number of free
+accounts one phone creates can be limited. It keeps the network address a new key came from for two days, to limit
+how many keys one network registers.
+
 ## What happens when you practice
 
 **On your phone.** Stage Sensei records your speech and measures your pace, pauses and timing on the phone itself. The
-live word count during a speech uses Android's on-device speech recognition, so that audio is not sent anywhere.
-Recordings, transcripts, scores and history are stored in the app's private storage. They are excluded from Android
-cloud backup and from transfers to a new phone. You can have recordings deleted automatically after analysis in
+live word count during a speech uses on-device speech recognition (Android's, or Apple's on iPhone), so that audio is
+not sent anywhere.
+Recordings, transcripts, scores and history are stored in the app's private storage. They are excluded from Android cloud
+backup and iCloud backup, and from transfers to a new phone. On iPhone, iOS also keeps them encrypted after a restart until
+the phone is first unlocked. You can have recordings deleted automatically after analysis in
 Settings. When you sign in, the app brings back from our server each of your speeches with its review: its date,
 exercise, language, length, score, title, transcript, feedback, the measurements behind the voice lanes, and whether
 you marked it as a favorite. Recordings are not brought back. Searching your speeches for words happens on the phone,
@@ -119,7 +139,9 @@ For a negotiation it sends each spoken turn, the scenario you chose and its diff
 **What our server does with it.** It sends the audio to OpenAI to be transcribed, and the transcript and
 measurements to OpenAI to write the feedback: ratings, what worked, what to fix and suggested rewrites. In a
 negotiation, OpenAI also plays the other side. The recording is held in memory only for as long as transcription
-takes, and is never written to our database or disks.
+takes, and is never written to our database or disks. If the app sends the same recording again because the
+connection dropped, our server gives back the first transcript instead of charging your minutes twice; it keeps that
+answer for 24 hours, encrypted with your account's own key.
 
 **What our server keeps.** For each speech or negotiation it keeps:
 
@@ -138,10 +160,14 @@ username, so staff can answer support requests.
 
 ## Pro subscription and payments
 
-Pro is a subscription sold through Google Play. Google Play takes the payment and handles billing, renewals, refunds
-and cancellation under the [Google Play terms](https://play.google.com/about/play-terms/) and
-[Google's privacy policy](https://policies.google.com/privacy). We never receive your card number, billing address or
-other payment details.
+Pro is a subscription sold through Google Play on Android and through the App Store on iPhone. The store takes the
+payment and handles billing, renewals, refunds and cancellation under its own terms: the
+[Google Play terms](https://play.google.com/about/play-terms/) and [Google's privacy policy](https://policies.google.com/privacy),
+or Apple's [Media Services terms](https://www.apple.com/legal/internet-services/itunes/) and
+[privacy policy](https://www.apple.com/legal/privacy/). We never receive your card number, billing address or other
+payment details.
+
+**On Android (Google Play):**
 
 - **What the app sends Google Play:** when you buy, a random code that stands for your Stage Sensei account (not your name
   or email), so the purchase can be matched to your account.
@@ -154,8 +180,23 @@ other payment details.
 - **What we keep:** that information with your account, for as long as you have the account, so we know whether you
   have Pro. It is deleted with your account.
 
-Deleting your Stage Sensei account doesn't cancel the subscription. Cancel it first in Google Play under **Payments &
-subscriptions › Subscriptions**, or with **Manage subscription** in Stage Sensei's Settings.
+**On iPhone (App Store):**
+
+- **What the app sends the App Store:** when you buy, your Stage Sensei account's ID (not your name or email), so the
+  purchase can be matched to your account.
+- **What the app sends our server:** the signed transaction the App Store gives the app, after you buy, each time the
+  app starts, and when you tap Restore purchase.
+- **What we receive from Apple:** for each subscription, its plan, any offer such as a free trial, its status, when it
+  started and when it renews or ends, whether it renews automatically, whether it was refunded, the price and
+  currency, its transaction IDs, and whether it is a test purchase. Apple also notifies our server when a
+  subscription changes, through App Store Server Notifications, and our server asks Apple for a subscription's current
+  status when it needs it.
+- **What we keep:** that information with your account, for as long as you have the account. It is deleted with your
+  account.
+
+Deleting your Stage Sensei account doesn't cancel the subscription. Cancel it first: on Android in Google Play under
+**Payments & subscriptions › Subscriptions**, on iPhone in **Settings › your name › Subscriptions**, or with
+**Manage subscription** in Stage Sensei's Settings.
 
 ## Usage statistics and crash reports
 
@@ -168,7 +209,8 @@ it off also deletes crash reports not yet sent.
   free minutes or the month's recording minutes ran out, that the Pro screen was shown and from where in the app, and that Pro
   was bought, with the plan and whether it began with a free trial. Firebase also records Google Play purchases on
   its own: the product, price and currency. Firebase adds an identifier for this installation of the app, the phone's model, Android
-  version, language and country, the app's version, and which Google Play listing led to the install.
+  or iOS version, language and country, the app's version, and, on Android, which Google Play listing led to the
+  install.
 - **Crash reports:** what the app was doing when it crashed, the phone's model and state (such as free memory), and
   an identifier for this installation.
 
@@ -190,6 +232,9 @@ We use these service providers to run Stage Sensei, and only for that purpose:
 - **Resend.** It sends the emails with your sign-up or password codes. It receives your email address and the email's
   text (the code), and sends them through Amazon Web Services in the United States. Resend keeps a copy of each email
   it sent, and whether it was delivered, for 30 days.
+- **Apple.** On iPhone it provides Sign in with Apple, if you choose it; the App Store, which sells and bills the Pro
+  subscription and tells our server its status; and App Attest, which verifies that requests come from Stage Sensei
+  on a genuine Apple device.
 - **Google.** It provides Sign in with Google, if you choose it; Google Play, which sells and bills the Pro
   subscription and tells our server its status; Google Play Integrity, which verifies that requests come from Stage Sensei
   as installed through Google Play; and Firebase's usage statistics and crash reports, unless you turn
@@ -220,10 +265,12 @@ day.
 - **Your account:** until you delete it. A sign-in session ends after 180 days without use.
 - **Email codes:** until used, or up to one day after they expire (15 minutes after they are sent). **Copies of the
   emails at Resend:** 30 days.
-- **Rate-limit counts:** up to one day.
+- **Rate-limit counts:** up to one day. **The network address a new App Attest key came from (iPhone):** two days.
+- **A transcript kept so a repeated upload isn't charged twice:** 24 hours.
+- **An App Attest key (iPhone):** until no account was created with it and it hasn't been used for a year.
 - **Daily usage totals:** linked to your account until you delete it, then kept without it.
-- **Pro subscription records:** while you have your account; deleted with it. Google Play keeps its own records of
-  your purchases under Google's policies.
+- **Pro subscription records:** while you have your account; deleted with it. Google Play and the App Store keep their
+  own records of your purchases under their own policies.
 - **After deleting your account:** the pseudonymous identifier, with the free analysis time used and any
   suspension status, for one year.
 - **Firebase usage statistics:** 2 months at Google. **Crash reports:** 90 days at Google.
@@ -239,7 +286,8 @@ In the app, under **Settings › Your data**:
   every AI request record for your account right away, together with your account's encryption key, so a new install
   has nothing to bring back. Your account stays.
 - **Delete account** deletes your account and everything our server holds for it right away, and signs you out on
-  every phone. It doesn't cancel a Pro subscription; cancel that in Google Play first.
+  every phone. If you signed in with Apple, it also tells Apple to end Stage Sensei's access. It doesn't cancel a Pro
+  subscription; cancel that in Google Play or the App Store first.
 - **Delete my speeches from this phone** removes your speeches and recordings from the phone. What our server
   keeps stays there, so the app can bring your speeches back; to remove it there too, use
   **Delete my data on the server**.
@@ -262,6 +310,11 @@ protection terms.
 - No location, contacts, camera or files outside the app.
 
 ## Permissions the app uses
+
+On iPhone, Stage Sensei asks only for the **microphone**, to record your speeches, and uses it only while you practice.
+Reviews still finish if you leave the app, through iOS's background transfers, which need no permission.
+
+On Android:
 
 - **Microphone:** to record your speeches. It is used only while you practice.
 - **Google Play billing:** to buy Pro and restore a purchase.

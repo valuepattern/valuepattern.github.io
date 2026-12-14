@@ -1,15 +1,15 @@
 ---
 layout: default
 title: Stage Sensei Terms of Use
-description: Terms of Use for the Stage Sensei Android app published by Value Pattern Labs.
+description: Terms of Use for the Stage Sensei apps for Android and iPhone, published by Value Pattern Labs.
 permalink: /apps/android-app-speakpro/terms/
 ---
 
 # Terms of Use for Stage Sensei
 
-**Effective date:** November 27, 2026  
+**Effective date:** December 13, 2026  
 **Publisher:** Value Pattern Labs  
-**App package:** `com.valuepattern.speakpro`  
+**App:** `com.valuepattern.speakpro` on Google Play (Android) and the App Store (iPhone)  
 **Contact:** [support@valuepattern.com](mailto:support@valuepattern.com)
 
 These terms apply when you use the Stage Sensei app and the service behind it. By creating an account or using the app,
@@ -19,7 +19,8 @@ you agree to them. How we handle your data is described in the
 ## Who can use Stage Sensei
 
 You must be at least 13 years old, and old enough in your country to agree to these terms yourself or with a parent
-or guardian's permission. You need an account, and you are responsible for what happens under it. Keep your
+or guardian's permission. On Android you need an account to use Stage Sensei; on iPhone, only for AI review. You are responsible for what
+happens under your account. Keep your
 password to yourself, and tell us if you think someone else is using your account.
 
 ## What Stage Sensei does
@@ -43,19 +44,24 @@ example when an account makes unusual numbers of requests.
 
 ## Subscriptions and payment
 
-Pro is an auto-renewing subscription sold through Google Play, yearly or monthly. The price, in your currency, is
-shown in the app and on Google Play's purchase screen before you pay.
+Pro is an auto-renewing subscription, yearly or monthly, sold through Google Play on Android and through the App
+Store on iPhone ("the store" below). The price, in your currency, is shown in the app and on the store's purchase
+screen before you pay. A subscription bought in one store is managed and billed there.
+
+If you subscribe on iPhone, Apple's [Standard License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)
+also applies to your use of the app, alongside these terms.
 
 - **Free trial:** where offered, new subscribers can try Pro for free for the period shown. Unless you cancel before
   the trial ends, the subscription starts and you are charged.
-- **Renewal:** the subscription renews automatically at the end of each period, and Google Play charges you, until
+- **Renewal:** the subscription renews automatically at the end of each period, and the store charges you, until
   you cancel.
-- **Cancel:** at any time in Google Play under **Payments & subscriptions › Subscriptions**, or with **Manage
-  subscription** in Stage Sensei's Settings. You keep Pro until the end of the period you paid for.
-- **Refunds:** Google Play handles payments and refunds under its own
-  [refund policies](https://support.google.com/googleplay/answer/2479637). We can't issue refunds ourselves.
-- **Price changes:** if the price changes, Google Play tells you before it applies, as its rules require.
-- **Deleting your account** doesn't cancel the subscription. Cancel it in Google Play first.
+- **Cancel:** at any time: on Android in Google Play under **Payments & subscriptions › Subscriptions**, on iPhone in
+  **Settings › your name › Subscriptions**, or with **Manage subscription** in Stage Sensei's Settings. You keep Pro until the end of the period you paid for.
+- **Refunds:** the store handles payments and refunds under its own policies:
+  [Google Play's](https://support.google.com/googleplay/answer/2479637) or
+  [Apple's](https://support.apple.com/118223). We can't issue refunds ourselves.
+- **Price changes:** if the price changes, the store tells you before it applies, as its rules require.
+- **Deleting your account** doesn't cancel the subscription. Cancel it in the store first.
 
 ## Your content
 
@@ -82,7 +88,7 @@ We may suspend or close an account that breaks these rules. Where we can, we tel
 
 We keep improving Stage Sensei, so features, limits and the AI behind them may change. The service may sometimes be
 unavailable, for example during maintenance or an outage at one of our providers. We may stop offering Stage Sensei; if
-we do, we will tell you in advance, and Google Play will stop charging for the subscription.
+we do, we will tell you in advance, and the store will stop charging for the subscription.
 
 You can stop using Stage Sensei at any time and delete your account in the app or as described on
 [Delete your Stage Sensei account](/apps/android-app-speakpro/delete-account/).
