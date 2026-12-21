@@ -7,7 +7,7 @@ permalink: /apps/android-app-speakpro/privacy-policy/
 
 # Privacy Policy for Stage Sensei
 
-**Effective date:** December 13, 2026  
+**Effective date:** December 20, 2026  
 **Publisher:** Value Pattern Labs  
 **App:** `com.valuepattern.speakpro` on Google Play (Android) and the App Store (iPhone)  
 **Contact:** [support@valuepattern.com](mailto:support@valuepattern.com)
@@ -26,6 +26,8 @@ apps differ, it says which is which.
   transcripts and feedback.
 - Your recordings stay on your phone, and are not included in Android or iCloud backups. A recording can't be played on another
   phone or after a reinstall.
+- Speeches you record before you sign in stay on your phone, and nothing from them reaches our server until you sign
+  in. The first account you sign in with on that phone keeps them.
 - Unless you turn it off in Settings, the app sends Google Firebase usage statistics and crash reports. They never
   include your speeches, transcripts or recordings.
 - If you subscribe to Pro, Google Play (on Android) or the App Store (on iPhone) handles the payment. We never see
@@ -38,8 +40,9 @@ apps differ, it says which is which.
 
 ## Your account
 
-On Android you need an account to use Stage Sensei; on iPhone, only for AI reviews. You can create one in any of
-these ways:
+You can record speeches without an account; you need one for AI reviews. On Android, negotiation practice needs one
+too, and after you sign out the app asks you to sign in again before you record. You can create one in any of these
+ways:
 
 - **With Google.** We receive your Google account's ID, email address, name, and whether Google has verified the
   email address. We never see your Google password.

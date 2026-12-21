@@ -7,7 +7,7 @@ permalink: /apps/android-app-speakpro/terms/
 
 # Terms of Use for Stage Sensei
 
-**Effective date:** December 13, 2026  
+**Effective date:** December 20, 2026  
 **Publisher:** Value Pattern Labs  
 **App:** `com.valuepattern.speakpro` on Google Play (Android) and the App Store (iPhone)  
 **Contact:** [support@valuepattern.com](mailto:support@valuepattern.com)
@@ -19,7 +19,7 @@ you agree to them. How we handle your data is described in the
 ## Who can use Stage Sensei
 
 You must be at least 13 years old, and old enough in your country to agree to these terms yourself or with a parent
-or guardian's permission. On Android you need an account to use Stage Sensei; on iPhone, only for AI review. You are responsible for what
+or guardian's permission. You need an account for AI review, and on Android for negotiation practice. You are responsible for what
 happens under your account. Keep your
 password to yourself, and tell us if you think someone else is using your account.
 
