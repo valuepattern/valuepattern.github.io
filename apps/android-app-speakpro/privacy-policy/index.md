@@ -1,14 +1,14 @@
 ---
 layout: default
 title: Stage Sensei Privacy Policy
-description: Privacy Policy for the Stage Sensei apps for Android and iPhone, published by Value Pattern Labs.
+description: Privacy Policy for the Stage Sensei apps for Android and iPhone, published by Value Pattern.
 permalink: /apps/android-app-speakpro/privacy-policy/
 ---
 
 # Privacy Policy for Stage Sensei
 
 **Effective date:** December 20, 2026  
-**Publisher:** Value Pattern Labs  
+**Publisher:** Value Pattern  
 **App:** `com.valuepattern.speakpro` on Google Play (Android) and the App Store (iPhone)  
 **Contact:** [support@valuepattern.com](mailto:support@valuepattern.com)
 
@@ -341,4 +341,4 @@ takes effect.
 
 ## Contact
 
-Value Pattern Labs, [support@valuepattern.com](mailto:support@valuepattern.com)
+Value Pattern, [support@valuepattern.com](mailto:support@valuepattern.com)

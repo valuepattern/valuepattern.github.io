@@ -1,14 +1,14 @@
 ---
 layout: default
 title: Stage Sensei Terms of Use
-description: Terms of Use for the Stage Sensei apps for Android and iPhone, published by Value Pattern Labs.
+description: Terms of Use for the Stage Sensei apps for Android and iPhone, published by Value Pattern.
 permalink: /apps/android-app-speakpro/terms/
 ---
 
 # Terms of Use for Stage Sensei
 
 **Effective date:** December 20, 2026  
-**Publisher:** Value Pattern Labs  
+**Publisher:** Value Pattern  
 **App:** `com.valuepattern.speakpro` on Google Play (Android) and the App Store (iPhone)  
 **Contact:** [support@valuepattern.com](mailto:support@valuepattern.com)
 
@@ -107,4 +107,4 @@ you in the app before they take effect. If you keep using Stage Sensei after tha
 
 ## Contact
 
-Value Pattern Labs, [support@valuepattern.com](mailto:support@valuepattern.com)
+Value Pattern, [support@valuepattern.com](mailto:support@valuepattern.com)

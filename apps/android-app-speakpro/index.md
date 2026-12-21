@@ -1,14 +1,14 @@
 ---
 layout: default
 title: Stage Sensei Support
-description: Help and contact for Stage Sensei, the speech practice app for Android and iPhone by Value Pattern Labs.
+description: Help and contact for Stage Sensei, the speech practice app for Android and iPhone by Value Pattern.
 permalink: /apps/android-app-speakpro/
 ---
 
 # Stage Sensei
 
 Stage Sensei helps you practice interviews, speeches and negotiations out loud, with feedback on how you spoke and
-what you said. It is made by Value Pattern Labs for Android and iPhone.
+what you said. It is made by Value Pattern for Android and iPhone.
 
 ## Contact
 

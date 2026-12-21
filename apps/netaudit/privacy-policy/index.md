@@ -1,21 +1,21 @@
 ---
 layout: default
 title: NetAudit Privacy Policy
-description: Privacy Policy for the NetAudit Android app published by Value Pattern Labs.
+description: Privacy Policy for the NetAudit Android app published by Value Pattern.
 permalink: /apps/netaudit/privacy-policy/
 ---
 
 # Privacy Policy for NetAudit
 
 **Effective date:** November 1, 2026  
-**Publisher:** Value Pattern Labs  
+**Publisher:** Value Pattern  
 **App package:** `com.valuepattern.netaudit`
 
 This Privacy Policy explains how the NetAudit Android app (the **“App”**) accesses, uses, stores, and shares information. If you have questions, contact us at [support@valuepattern.com](mailto:support@valuepattern.com).
 
 ## Summary
 
-NetAudit inspects the Wi‑Fi networks around you and the devices on your local network. It does not require an account, and Value Pattern Labs does not run a server for it: scan results, device lists, network names, addresses, passwords and settings stay on your device. A few tests you start yourself contact public internet services, as described below. The App also uses Google AdMob to show ads, Google’s User Messaging Platform (UMP) to manage privacy choices, and Google Firebase for usage analytics and crash reports. Those Google services collect certain device, usage and diagnostic data as described below.
+NetAudit inspects the Wi‑Fi networks around you and the devices on your local network. It does not require an account, and Value Pattern does not run a server for it: scan results, device lists, network names, addresses, passwords and settings stay on your device. A few tests you start yourself contact public internet services, as described below. The App also uses Google AdMob to show ads, Google’s User Messaging Platform (UMP) to manage privacy choices, and Google Firebase for usage analytics and crash reports. Those Google services collect certain device, usage and diagnostic data as described below.
 
 ## Information used by App features
 
@@ -104,7 +104,7 @@ You can also:
 - clear the App’s storage in Android settings to remove its device inventory, saved passwords and pairing keys, measurements, settings, and locally stored consent state; or
 - uninstall the App to remove all of its on-device data.
 
-Value Pattern Labs does not sell personal information for money. Google’s use of information for personalized or cross-context behavioral advertising may be considered “sharing,” “targeted advertising,” or a “sale” under some privacy laws. Use the choices presented by UMP, your Android advertising controls, or Google’s advertising controls to limit that processing where available.
+Value Pattern does not sell personal information for money. Google’s use of information for personalized or cross-context behavioral advertising may be considered “sharing,” “targeted advertising,” or a “sale” under some privacy laws. Use the choices presented by UMP, your Android advertising controls, or Google’s advertising controls to limit that processing where available.
 
 ## Permissions
 
@@ -121,21 +121,21 @@ The App does not request background location, contacts, camera, microphone, or s
 
 ## Retention and deletion
 
-Value Pattern Labs does not operate an account or backend for the App and therefore holds no scan results, device lists, passwords or settings to retain or delete. Clear the App’s storage or uninstall it to remove this information from your device.
+Value Pattern does not operate an account or backend for the App and therefore holds no scan results, device lists, passwords or settings to retain or delete. Clear the App’s storage or uninstall it to remove this information from your device.
 
 Google determines how long it retains information collected through AdMob, UMP and Firebase. Requests concerning that information should be made using the controls and request methods described in [Google’s privacy policy](https://policies.google.com/privacy).
 
 ## International data transfers
 
-Value Pattern Labs does not receive the App’s network data. Google, Cloudflare and the IP lookup services may process the information described above in countries other than the one where you live, subject to the safeguards described in their policies.
+Value Pattern does not receive the App’s network data. Google, Cloudflare and the IP lookup services may process the information described above in countries other than the one where you live, subject to the safeguards described in their policies.
 
 ## Children’s privacy
 
-The App is not directed to children under 13, and Value Pattern Labs does not knowingly collect personal information from children through the App. The App’s advertising configuration does not identify users as children or as under the applicable age of consent. If you believe a child has provided personal information through a third-party service, contact us and the applicable service provider.
+The App is not directed to children under 13, and Value Pattern does not knowingly collect personal information from children through the App. The App’s advertising configuration does not identify users as children or as under the applicable age of consent. If you believe a child has provided personal information through a third-party service, contact us and the applicable service provider.
 
 ## Your privacy rights
 
-Depending on where you live, you may have rights regarding personal information, including rights to access, correct, delete, restrict, or object to processing, and to withdraw consent. Because Value Pattern Labs does not receive the App’s network data or maintain App accounts, most requests relating to advertising or analytics data must be directed to Google or exercised through Google’s and Android’s privacy controls. You may contact us if you need help identifying the appropriate route for a request.
+Depending on where you live, you may have rights regarding personal information, including rights to access, correct, delete, restrict, or object to processing, and to withdraw consent. Because Value Pattern does not receive the App’s network data or maintain App accounts, most requests relating to advertising or analytics data must be directed to Google or exercised through Google’s and Android’s privacy controls. You may contact us if you need help identifying the appropriate route for a request.
 
 ## Changes to this policy
 

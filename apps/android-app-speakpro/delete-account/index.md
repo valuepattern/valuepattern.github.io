@@ -1,16 +1,16 @@
 ---
 layout: default
 title: Delete your Stage Sensei account
-description: How to delete your Stage Sensei account and the data Value Pattern Labs keeps for it.
+description: How to delete your Stage Sensei account and the data Value Pattern keeps for it.
 permalink: /apps/android-app-speakpro/delete-account/
 ---
 
 # Delete your Stage Sensei account
 
 **App:** Stage Sensei (`com.valuepattern.speakpro`)  
-**Publisher:** Value Pattern Labs
+**Publisher:** Value Pattern
 
-You can delete your Stage Sensei account, and everything Value Pattern Labs keeps for it, at any time.
+You can delete your Stage Sensei account, and everything Value Pattern keeps for it, at any time.
 
 **If you subscribe to Pro, cancel the subscription first.** Deleting your account doesn't cancel it. Cancel it on
 Android in Google Play under **Payments & subscriptions › Subscriptions**, on iPhone in **Settings › your name ›
