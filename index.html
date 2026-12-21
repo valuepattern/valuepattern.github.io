@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Value Pattern Labs: apps for self-improvement</title>
+<meta name="description" content="Value Pattern Labs makes apps for self-improvement, starting with Stage Sensei, a speech coach for Android and iPhone.">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Bricolage Grotesque";src:url(/assets/fonts/bricolage-grotesque-latin.woff2) format("woff2");font-weight:300 800;font-stretch:75% 100%;font-display:swap}
+:root{--paper:#F4F6F8;--ink:#17203A;--muted:#566079;--line:#D6DBE3;--cobalt:#2B4FD6;--cobalt-soft:#8FA6FF;--white:#FFFFFF}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.6 "Bricolage Grotesque",system-ui,-apple-system,"Segoe UI",sans-serif;font-variation-settings:"opsz" 14}
+a{color:var(--cobalt);text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--cobalt);outline-offset:3px;border-radius:4px}
+.wrap{max-width:68rem;margin:0 auto;padding:0 1.5rem}
+
+.top{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:1.4rem}
+.brand{display:flex;align-items:center;gap:.6rem;color:var(--ink);text-decoration:none;font-weight:650;letter-spacing:-.01em;white-space:nowrap}
+.brand img{width:28px;height:28px}
+.top nav{display:flex;gap:1.4rem}
+.top nav a{color:var(--muted);text-decoration:none;font-weight:500}
+.top nav a:hover{color:var(--ink)}
+
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:3rem;align-items:center;padding-block:3.5rem 5rem}
+.hero h1{margin:0 0 1.4rem;font-size:clamp(2.6rem,5.6vw,4.6rem);line-height:1.02;font-weight:700;font-stretch:90%;letter-spacing:-.012em;font-variation-settings:"opsz" 96;max-width:12ch}
+.hero p{margin:0;font-size:1.25rem;line-height:1.55;color:var(--muted);max-width:36ch}
+.field{width:100%;height:auto;display:block}
+.field line{stroke-width:2.6;stroke-linecap:round;transform-box:fill-box;transform-origin:center;transform:rotate(var(--to))}
+.field .off{stroke:#B4BCCA}.field .mid{stroke:#7F8FB5}.field .on{stroke:var(--cobalt)}
+@media (prefers-reduced-motion:no-preference){
+ .field line{animation:settle 1.4s cubic-bezier(.2,.7,.2,1) both;animation-delay:var(--d)}
+ @keyframes settle{from{transform:rotate(var(--from));opacity:.25}to{transform:rotate(var(--to));opacity:1}}
+}
+
+section{padding:4.5rem 0;border-top:1px solid var(--line)}
+h2{margin:0 0 2rem;font-size:clamp(1.7rem,3vw,2.2rem);line-height:1.15;font-weight:680;font-stretch:92%;letter-spacing:-.008em;font-variation-settings:"opsz" 48}
+
+.app{display:grid;grid-template-columns:auto minmax(0,1fr);gap:2rem;align-items:start;background:var(--white);border:1px solid var(--line);border-radius:22px;padding:2rem}
+.app>img{width:112px;height:112px;border-radius:25px;display:block}
+.app h3{margin:.1rem 0 .2rem;font-size:1.75rem;line-height:1.15;font-weight:700;letter-spacing:-.015em}
+.app .kind{margin:0 0 1rem;color:var(--muted)}
+.app .about{margin:0 0 1.5rem;max-width:60ch}
+.get{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem 1.25rem;margin-bottom:1.5rem}
+.btn{display:inline-block;background:var(--ink);color:var(--white);text-decoration:none;font-weight:600;padding:.75rem 1.25rem;border-radius:12px}
+.btn:hover{background:var(--cobalt)}
+.soon{color:var(--muted)}
+.links{display:flex;flex-wrap:wrap;gap:.4rem 1.5rem;margin:0;padding:1.1rem 0 0;border-top:1px solid var(--line);list-style:none;font-size:.97rem}
+
+.beliefs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2.25rem 3.5rem;margin:0;padding:0;list-style:none}
+.beliefs h3{margin:0 0 .4rem;font-size:1.2rem;font-weight:650;letter-spacing:-.01em;white-space:nowrap}
+.beliefs p{margin:0;color:var(--muted);max-width:42ch}
+
+.contact p{margin:0 0 .6rem;max-width:56ch}
+.contact .mail{font-size:clamp(1.4rem,3vw,1.9rem);font-weight:600;letter-spacing:-.01em}
+
+footer{border-top:1px solid var(--line);padding:2rem 0 3rem;color:var(--muted);font-size:.95rem}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem}
+
+@media (max-width:820px){
+ .hero{grid-template-columns:1fr;gap:2rem;padding-block:2rem 3.5rem}
+ .field{max-width:30rem}
+ .beliefs{grid-template-columns:1fr;gap:1.75rem}
+}
+@media (max-width:560px){
+ .top nav{gap:.85rem;font-size:.9rem}
+ .brand{font-size:.95rem;gap:.5rem}
+ .app{grid-template-columns:1fr;gap:1.25rem;padding:1.5rem}
+ .app>img{width:88px;height:88px;border-radius:20px}
+ section{padding:3.5rem 0}
+}
+</style>
+</head>
+<body>
+<header class="wrap top">
+  <a class="brand" href="/"><img src="/assets/img/favicon.svg" alt="" width="28" height="28">Value Pattern Labs</a>
+  <nav aria-label="Main"><a href="#apps">Apps</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <div>
+      <h1>Tools for getting better at the things that matter.</h1>
+      <p>Value Pattern Labs makes apps for self-improvement: short, focused practice that fits into a busy day, with honest feedback that shows you what to work on next.</p>
+    </div>
+    <svg class="field" viewBox="0 0 442 374" aria-hidden="true" focusable="false">
+    <line class="off" x1="3.1" y1="19.1" x2="21.1" y2="19.1" style="--to:-32deg;--from:-77deg;--d:0ms"/>
+    <line class="off" x1="40.1" y1="10.8" x2="58.1" y2="10.8" style="--to:6deg;--from:1deg;--d:55ms"/>
+    <line class="off" x1="75.1" y1="11.0" x2="93.1" y2="11.0" style="--to:-83deg;--from:-74deg;--d:110ms"/>
+    <line class="off" x1="114.2" y1="12.0" x2="132.5" y2="12.0" style="--to:-15deg;--from:-50deg;--d:165ms"/>
+    <line class="off" x1="148.7" y1="17.9" x2="167.7" y2="17.9" style="--to:13deg;--from:-19deg;--d:220ms"/>
+    <line class="off" x1="172.7" y1="20.4" x2="192.7" y2="20.4" style="--to:46deg;--from:-38deg;--d:275ms"/>
+    <line class="mid" x1="207.8" y1="15.7" x2="228.8" y2="15.7" style="--to:-51deg;--from:57deg;--d:330ms"/>
+    <line class="mid" x1="244.3" y1="17.6" x2="266.4" y2="17.6" style="--to:-44deg;--from:-23deg;--d:385ms"/>
+    <line class="mid" x1="276.5" y1="16.0" x2="299.5" y2="16.0" style="--to:-30deg;--from:-53deg;--d:440ms"/>
+    <line class="on" x1="311.1" y1="16.9" x2="334.8" y2="16.9" style="--to:-34deg;--from:15deg;--d:495ms"/>
+    <line class="on" x1="345.0" y1="17.0" x2="369.0" y2="17.0" style="--to:-38deg;--from:36deg;--d:550ms"/>
+    <line class="on" x1="379.0" y1="17.0" x2="403.0" y2="17.0" style="--to:-38deg;--from:68deg;--d:605ms"/>
+    <line class="on" x1="413.0" y1="17.0" x2="437.0" y2="17.0" style="--to:-38deg;--from:-69deg;--d:660ms"/>
+    <line class="off" x1="11.6" y1="46.1" x2="29.6" y2="46.1" style="--to:-15deg;--from:-2deg;--d:12ms"/>
+    <line class="off" x1="44.4" y1="54.7" x2="62.4" y2="54.7" style="--to:-83deg;--from:13deg;--d:67ms"/>
+    <line class="off" x1="73.4" y1="53.7" x2="91.4" y2="53.7" style="--to:67deg;--from:17deg;--d:122ms"/>
+    <line class="off" x1="109.3" y1="55.5" x2="127.6" y2="55.5" style="--to:11deg;--from:80deg;--d:177ms"/>
+    <line class="off" x1="145.4" y1="45.9" x2="164.4" y2="45.9" style="--to:-10deg;--from:36deg;--d:232ms"/>
+    <line class="off" x1="181.7" y1="54.0" x2="201.6" y2="54.0" style="--to:6deg;--from:-39deg;--d:287ms"/>
+    <line class="mid" x1="211.7" y1="47.7" x2="232.7" y2="47.7" style="--to:-29deg;--from:-7deg;--d:342ms"/>
+    <line class="mid" x1="242.2" y1="49.0" x2="264.3" y2="49.0" style="--to:-45deg;--from:48deg;--d:397ms"/>
+    <line class="mid" x1="276.9" y1="50.7" x2="299.9" y2="50.7" style="--to:-43deg;--from:67deg;--d:452ms"/>
+    <line class="on" x1="311.1" y1="51.0" x2="334.8" y2="51.0" style="--to:-40deg;--from:69deg;--d:507ms"/>
+    <line class="on" x1="345.0" y1="51.0" x2="369.0" y2="51.0" style="--to:-38deg;--from:-15deg;--d:562ms"/>
+    <line class="on" x1="379.0" y1="51.0" x2="403.0" y2="51.0" style="--to:-38deg;--from:-63deg;--d:617ms"/>
+    <line class="on" x1="413.0" y1="51.0" x2="437.0" y2="51.0" style="--to:-38deg;--from:-3deg;--d:672ms"/>
+    <line class="off" x1="4.7" y1="78.1" x2="22.7" y2="78.1" style="--to:16deg;--from:-15deg;--d:24ms"/>
+    <line class="off" x1="42.9" y1="91.3" x2="60.9" y2="91.3" style="--to:-24deg;--from:34deg;--d:79ms"/>
+    <line class="off" x1="77.6" y1="87.5" x2="95.6" y2="87.5" style="--to:3deg;--from:-80deg;--d:134ms"/>
+    <line class="off" x1="113.5" y1="90.0" x2="131.9" y2="90.0" style="--to:66deg;--from:54deg;--d:189ms"/>
+    <line class="off" x1="142.3" y1="80.4" x2="161.3" y2="80.4" style="--to:-23deg;--from:24deg;--d:244ms"/>
+    <line class="off" x1="172.9" y1="82.2" x2="192.9" y2="82.2" style="--to:-66deg;--from:-61deg;--d:299ms"/>
+    <line class="mid" x1="207.4" y1="81.5" x2="228.4" y2="81.5" style="--to:-33deg;--from:-63deg;--d:354ms"/>
+    <line class="mid" x1="243.4" y1="82.8" x2="265.4" y2="82.8" style="--to:-49deg;--from:67deg;--d:409ms"/>
+    <line class="mid" x1="276.7" y1="84.4" x2="299.7" y2="84.4" style="--to:-28deg;--from:-27deg;--d:464ms"/>
+    <line class="on" x1="310.9" y1="85.3" x2="334.5" y2="85.3" style="--to:-37deg;--from:89deg;--d:519ms"/>
+    <line class="on" x1="345.0" y1="85.0" x2="369.0" y2="85.0" style="--to:-38deg;--from:-72deg;--d:574ms"/>
+    <line class="on" x1="379.0" y1="85.0" x2="403.0" y2="85.0" style="--to:-38deg;--from:-61deg;--d:629ms"/>
+    <line class="on" x1="413.0" y1="85.0" x2="437.0" y2="85.0" style="--to:-38deg;--from:-64deg;--d:684ms"/>
+    <line class="off" x1="1.4" y1="119.4" x2="19.4" y2="119.4" style="--to:8deg;--from:86deg;--d:36ms"/>
+    <line class="off" x1="44.7" y1="115.7" x2="62.7" y2="115.7" style="--to:65deg;--from:-24deg;--d:91ms"/>
+    <line class="off" x1="79.8" y1="119.5" x2="97.8" y2="119.5" style="--to:-60deg;--from:50deg;--d:146ms"/>
+    <line class="off" x1="106.2" y1="123.1" x2="124.5" y2="123.1" style="--to:-31deg;--from:87deg;--d:201ms"/>
+    <line class="off" x1="147.0" y1="122.7" x2="166.1" y2="122.7" style="--to:46deg;--from:43deg;--d:256ms"/>
+    <line class="off" x1="177.2" y1="117.6" x2="197.1" y2="117.6" style="--to:-46deg;--from:-85deg;--d:311ms"/>
+    <line class="mid" x1="209.0" y1="117.3" x2="230.0" y2="117.3" style="--to:-61deg;--from:35deg;--d:366ms"/>
+    <line class="mid" x1="243.7" y1="121.0" x2="265.8" y2="121.0" style="--to:1deg;--from:88deg;--d:421ms"/>
+    <line class="mid" x1="277.2" y1="118.3" x2="300.2" y2="118.3" style="--to:-18deg;--from:-49deg;--d:476ms"/>
+    <line class="on" x1="310.9" y1="119.1" x2="334.6" y2="119.1" style="--to:-39deg;--from:72deg;--d:531ms"/>
+    <line class="on" x1="345.0" y1="119.0" x2="369.0" y2="119.0" style="--to:-38deg;--from:54deg;--d:586ms"/>
+    <line class="on" x1="379.0" y1="119.0" x2="403.0" y2="119.0" style="--to:-38deg;--from:51deg;--d:641ms"/>
+    <line class="on" x1="413.0" y1="119.0" x2="437.0" y2="119.0" style="--to:-38deg;--from:52deg;--d:696ms"/>
+    <line class="off" x1="12.2" y1="159.6" x2="30.2" y2="159.6" style="--to:-30deg;--from:-19deg;--d:48ms"/>
+    <line class="off" x1="48.3" y1="156.1" x2="66.3" y2="156.1" style="--to:-18deg;--from:-59deg;--d:103ms"/>
+    <line class="off" x1="71.1" y1="158.7" x2="89.1" y2="158.7" style="--to:-67deg;--from:55deg;--d:158ms"/>
+    <line class="off" x1="114.2" y1="159.4" x2="132.5" y2="159.4" style="--to:-62deg;--from:28deg;--d:213ms"/>
+    <line class="off" x1="144.1" y1="148.7" x2="163.1" y2="148.7" style="--to:-29deg;--from:-87deg;--d:268ms"/>
+    <line class="off" x1="178.4" y1="153.3" x2="198.4" y2="153.3" style="--to:45deg;--from:78deg;--d:323ms"/>
+    <line class="mid" x1="213.1" y1="155.3" x2="234.1" y2="155.3" style="--to:-25deg;--from:-52deg;--d:378ms"/>
+    <line class="mid" x1="243.0" y1="151.8" x2="265.1" y2="151.8" style="--to:-40deg;--from:16deg;--d:433ms"/>
+    <line class="mid" x1="277.3" y1="152.1" x2="300.3" y2="152.1" style="--to:-39deg;--from:74deg;--d:488ms"/>
+    <line class="on" x1="311.1" y1="153.1" x2="334.8" y2="153.1" style="--to:-37deg;--from:73deg;--d:543ms"/>
+    <line class="on" x1="345.0" y1="153.0" x2="369.0" y2="153.0" style="--to:-38deg;--from:6deg;--d:598ms"/>
+    <line class="on" x1="379.0" y1="153.0" x2="403.0" y2="153.0" style="--to:-38deg;--from:-57deg;--d:653ms"/>
+    <line class="on" x1="413.0" y1="153.0" x2="437.0" y2="153.0" style="--to:-38deg;--from:-5deg;--d:708ms"/>
+    <line class="off" x1="8.8" y1="184.6" x2="26.8" y2="184.6" style="--to:41deg;--from:3deg;--d:60ms"/>
+    <line class="off" x1="46.0" y1="181.5" x2="64.0" y2="181.5" style="--to:10deg;--from:11deg;--d:115ms"/>
+    <line class="off" x1="72.9" y1="190.8" x2="90.9" y2="190.8" style="--to:-45deg;--from:1deg;--d:170ms"/>
+    <line class="off" x1="113.3" y1="192.5" x2="131.6" y2="192.5" style="--to:8deg;--from:-10deg;--d:225ms"/>
+    <line class="off" x1="143.6" y1="187.1" x2="162.6" y2="187.1" style="--to:10deg;--from:35deg;--d:280ms"/>
+    <line class="off" x1="177.3" y1="186.8" x2="197.3" y2="186.8" style="--to:-18deg;--from:79deg;--d:335ms"/>
+    <line class="mid" x1="213.1" y1="190.1" x2="234.1" y2="190.1" style="--to:-1deg;--from:-43deg;--d:390ms"/>
+    <line class="mid" x1="246.0" y1="188.5" x2="268.0" y2="188.5" style="--to:-22deg;--from:-65deg;--d:445ms"/>
+    <line class="mid" x1="277.4" y1="186.0" x2="300.4" y2="186.0" style="--to:-43deg;--from:-47deg;--d:500ms"/>
+    <line class="on" x1="311.3" y1="187.2" x2="335.0" y2="187.2" style="--to:-40deg;--from:71deg;--d:555ms"/>
+    <line class="on" x1="345.0" y1="187.0" x2="369.0" y2="187.0" style="--to:-38deg;--from:-64deg;--d:610ms"/>
+    <line class="on" x1="379.0" y1="187.0" x2="403.0" y2="187.0" style="--to:-38deg;--from:81deg;--d:665ms"/>
+    <line class="on" x1="413.0" y1="187.0" x2="437.0" y2="187.0" style="--to:-38deg;--from:60deg;--d:720ms"/>
+    <line class="off" x1="7.0" y1="221.2" x2="25.0" y2="221.2" style="--to:-61deg;--from:-29deg;--d:72ms"/>
+    <line class="off" x1="39.5" y1="224.1" x2="57.5" y2="224.1" style="--to:-55deg;--from:-86deg;--d:127ms"/>
+    <line class="off" x1="75.2" y1="214.3" x2="93.2" y2="214.3" style="--to:10deg;--from:-30deg;--d:182ms"/>
+    <line class="off" x1="110.0" y1="215.2" x2="128.3" y2="215.2" style="--to:19deg;--from:87deg;--d:237ms"/>
+    <line class="off" x1="149.0" y1="216.4" x2="168.0" y2="216.4" style="--to:37deg;--from:-42deg;--d:292ms"/>
+    <line class="off" x1="179.7" y1="218.8" x2="199.6" y2="218.8" style="--to:-68deg;--from:-67deg;--d:347ms"/>
+    <line class="mid" x1="213.4" y1="223.2" x2="234.4" y2="223.2" style="--to:-26deg;--from:-43deg;--d:402ms"/>
+    <line class="mid" x1="245.9" y1="221.3" x2="267.9" y2="221.3" style="--to:-46deg;--from:36deg;--d:457ms"/>
+    <line class="mid" x1="276.5" y1="221.4" x2="299.4" y2="221.4" style="--to:-44deg;--from:-13deg;--d:512ms"/>
+    <line class="on" x1="311.5" y1="221.1" x2="335.2" y2="221.1" style="--to:-40deg;--from:54deg;--d:567ms"/>
+    <line class="on" x1="345.0" y1="221.0" x2="369.0" y2="221.0" style="--to:-38deg;--from:65deg;--d:622ms"/>
+    <line class="on" x1="379.0" y1="221.0" x2="403.0" y2="221.0" style="--to:-38deg;--from:77deg;--d:677ms"/>
+    <line class="on" x1="413.0" y1="221.0" x2="437.0" y2="221.0" style="--to:-38deg;--from:-47deg;--d:732ms"/>
+    <line class="off" x1="3.3" y1="248.7" x2="21.3" y2="248.7" style="--to:-70deg;--from:-54deg;--d:84ms"/>
+    <line class="off" x1="39.3" y1="258.6" x2="57.3" y2="258.6" style="--to:-34deg;--from:-38deg;--d:139ms"/>
+    <line class="off" x1="71.5" y1="252.9" x2="89.5" y2="252.9" style="--to:-0deg;--from:-87deg;--d:194ms"/>
+    <line class="off" x1="103.4" y1="258.1" x2="121.8" y2="258.1" style="--to:-45deg;--from:9deg;--d:249ms"/>
+    <line class="off" x1="143.2" y1="260.1" x2="162.2" y2="260.1" style="--to:-53deg;--from:-71deg;--d:304ms"/>
+    <line class="off" x1="176.4" y1="255.0" x2="196.3" y2="255.0" style="--to:26deg;--from:60deg;--d:359ms"/>
+    <line class="mid" x1="210.5" y1="256.3" x2="231.5" y2="256.3" style="--to:-29deg;--from:87deg;--d:414ms"/>
+    <line class="mid" x1="245.5" y1="255.9" x2="267.5" y2="255.9" style="--to:-35deg;--from:24deg;--d:469ms"/>
+    <line class="mid" x1="277.1" y1="253.9" x2="300.1" y2="253.9" style="--to:-34deg;--from:-67deg;--d:524ms"/>
+    <line class="on" x1="311.4" y1="254.8" x2="335.0" y2="254.8" style="--to:-40deg;--from:-61deg;--d:579ms"/>
+    <line class="on" x1="345.0" y1="255.0" x2="369.0" y2="255.0" style="--to:-38deg;--from:31deg;--d:634ms"/>
+    <line class="on" x1="379.0" y1="255.0" x2="403.0" y2="255.0" style="--to:-38deg;--from:-7deg;--d:689ms"/>
+    <line class="on" x1="413.0" y1="255.0" x2="437.0" y2="255.0" style="--to:-38deg;--from:83deg;--d:744ms"/>
+    <line class="off" x1="8.7" y1="285.4" x2="26.7" y2="285.4" style="--to:85deg;--from:84deg;--d:96ms"/>
+    <line class="off" x1="40.0" y1="282.0" x2="58.0" y2="282.0" style="--to:-34deg;--from:-21deg;--d:151ms"/>
+    <line class="off" x1="76.0" y1="284.8" x2="94.0" y2="284.8" style="--to:-5deg;--from:1deg;--d:206ms"/>
+    <line class="off" x1="106.7" y1="283.6" x2="125.0" y2="283.6" style="--to:-86deg;--from:-18deg;--d:261ms"/>
+    <line class="off" x1="137.9" y1="286.7" x2="157.0" y2="286.7" style="--to:-75deg;--from:-48deg;--d:316ms"/>
+    <line class="off" x1="177.3" y1="291.4" x2="197.3" y2="291.4" style="--to:-2deg;--from:28deg;--d:371ms"/>
+    <line class="mid" x1="213.2" y1="288.2" x2="234.2" y2="288.2" style="--to:0deg;--from:-31deg;--d:426ms"/>
+    <line class="mid" x1="242.4" y1="290.0" x2="264.4" y2="290.0" style="--to:3deg;--from:26deg;--d:481ms"/>
+    <line class="mid" x1="278.3" y1="289.9" x2="301.3" y2="289.9" style="--to:-45deg;--from:23deg;--d:536ms"/>
+    <line class="on" x1="311.4" y1="288.7" x2="335.1" y2="288.7" style="--to:-34deg;--from:4deg;--d:591ms"/>
+    <line class="on" x1="345.0" y1="289.0" x2="369.0" y2="289.0" style="--to:-38deg;--from:59deg;--d:646ms"/>
+    <line class="on" x1="379.0" y1="289.0" x2="403.0" y2="289.0" style="--to:-38deg;--from:35deg;--d:701ms"/>
+    <line class="on" x1="413.0" y1="289.0" x2="437.0" y2="289.0" style="--to:-38deg;--from:-25deg;--d:756ms"/>
+    <line class="off" x1="12.7" y1="323.8" x2="30.7" y2="323.8" style="--to:-71deg;--from:23deg;--d:108ms"/>
+    <line class="off" x1="44.5" y1="322.9" x2="62.5" y2="322.9" style="--to:23deg;--from:-89deg;--d:163ms"/>
+    <line class="off" x1="79.5" y1="323.0" x2="97.5" y2="323.0" style="--to:53deg;--from:6deg;--d:218ms"/>
+    <line class="off" x1="104.1" y1="326.1" x2="122.4" y2="326.1" style="--to:25deg;--from:-45deg;--d:273ms"/>
+    <line class="off" x1="140.8" y1="325.7" x2="159.8" y2="325.7" style="--to:-70deg;--from:-53deg;--d:328ms"/>
+    <line class="off" x1="181.5" y1="322.9" x2="201.5" y2="322.9" style="--to:17deg;--from:-21deg;--d:383ms"/>
+    <line class="mid" x1="211.8" y1="324.9" x2="232.8" y2="324.9" style="--to:-21deg;--from:21deg;--d:438ms"/>
+    <line class="mid" x1="242.1" y1="321.4" x2="264.1" y2="321.4" style="--to:-17deg;--from:-44deg;--d:493ms"/>
+    <line class="mid" x1="277.0" y1="323.2" x2="300.0" y2="323.2" style="--to:-24deg;--from:-88deg;--d:548ms"/>
+    <line class="on" x1="311.0" y1="323.1" x2="334.7" y2="323.1" style="--to:-40deg;--from:35deg;--d:603ms"/>
+    <line class="on" x1="345.0" y1="323.0" x2="369.0" y2="323.0" style="--to:-38deg;--from:-6deg;--d:658ms"/>
+    <line class="on" x1="379.0" y1="323.0" x2="403.0" y2="323.0" style="--to:-38deg;--from:-54deg;--d:713ms"/>
+    <line class="on" x1="413.0" y1="323.0" x2="437.0" y2="323.0" style="--to:-38deg;--from:-7deg;--d:768ms"/>
+    <line class="off" x1="14.6" y1="356.3" x2="32.6" y2="356.3" style="--to:58deg;--from:-42deg;--d:120ms"/>
+    <line class="off" x1="48.2" y1="352.9" x2="66.2" y2="352.9" style="--to:-52deg;--from:15deg;--d:175ms"/>
+    <line class="off" x1="76.3" y1="363.3" x2="94.3" y2="363.3" style="--to:-64deg;--from:-66deg;--d:230ms"/>
+    <line class="off" x1="109.9" y1="362.1" x2="128.3" y2="362.1" style="--to:52deg;--from:37deg;--d:285ms"/>
+    <line class="off" x1="148.1" y1="356.8" x2="167.1" y2="356.8" style="--to:-47deg;--from:-86deg;--d:340ms"/>
+    <line class="off" x1="176.9" y1="356.5" x2="196.9" y2="356.5" style="--to:-73deg;--from:-36deg;--d:395ms"/>
+    <line class="mid" x1="209.4" y1="355.7" x2="230.4" y2="355.7" style="--to:-51deg;--from:61deg;--d:450ms"/>
+    <line class="mid" x1="245.1" y1="358.5" x2="267.2" y2="358.5" style="--to:-55deg;--from:-68deg;--d:505ms"/>
+    <line class="mid" x1="278.0" y1="358.0" x2="301.0" y2="358.0" style="--to:-19deg;--from:-38deg;--d:560ms"/>
+    <line class="on" x1="311.1" y1="357.4" x2="334.8" y2="357.4" style="--to:-37deg;--from:16deg;--d:615ms"/>
+    <line class="on" x1="345.0" y1="357.0" x2="369.0" y2="357.0" style="--to:-38deg;--from:-81deg;--d:670ms"/>
+    <line class="on" x1="379.0" y1="357.0" x2="403.0" y2="357.0" style="--to:-38deg;--from:78deg;--d:725ms"/>
+    <line class="on" x1="413.0" y1="357.0" x2="437.0" y2="357.0" style="--to:-38deg;--from:-56deg;--d:780ms"/>
+    </svg>
+    
+  </div>
+
+  <section id="apps">
+    <div class="wrap">
+      <h2>Our apps</h2>
+      <article class="app">
+        <img src="/assets/img/stage-sensei.png" alt="Stage Sensei app icon" width="112" height="112">
+        <div>
+          <h3>Stage Sensei</h3>
+          <p class="kind">Speech coach for Android and iPhone</p>
+          <p class="about">Practice interviews, speeches and negotiations out loud, with honest feedback on how you spoke and what you said. Rehearse a behavioral interview, a commencement speech or a request for a raise, or take a random topic and practice speaking off the cuff. Built with privacy in mind, for native and non-native English speakers alike.</p>
+          <div class="get">
+            <a class="btn" href="https://play.google.com/store/apps/details?id=com.valuepattern.speakpro">Get it on Google Play</a>
+            <span class="soon">Coming soon to the App Store</span>
+          </div>
+          <ul class="links">
+            <li><a href="/apps/android-app-speakpro/">Help and support</a></li>
+            <li><a href="/apps/android-app-speakpro/privacy-policy/">Privacy policy</a></li>
+            <li><a href="/apps/android-app-speakpro/terms/">Terms of use</a></li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <h2>How we build</h2>
+      <ul class="beliefs">
+        <li><h3>Practice over theory</h3><p>Skills grow when you actually do the thing. Our apps get you practicing within a minute of opening them.</p></li>
+        <li><h3>Feedback you can act on</h3><p>Specific and honest: what went well, what to change, and what to try next time.</p></li>
+        <li><h3>Made for short sessions</h3><p>A few minutes between meetings is enough to make progress, and small sessions add up.</p></li>
+        <li><h3>Your data stays yours</h3><p>We collect only what an app needs to work, explain it plainly in each privacy policy, and let you delete it at any time.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <h2>Contact</h2>
+      <p class="mail"><a href="mailto:support@valuepattern.com">support@valuepattern.com</a></p>
+      <p>Questions about an app, feedback, partnerships or press. We answer within a few working days.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Value Pattern Labs</span>
+    <span>This website uses no cookies and no tracking.</span>
+  </div>
+</footer>
+</body>
+</html>
