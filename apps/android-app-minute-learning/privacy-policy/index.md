@@ -1,14 +1,14 @@
 ---
 layout: default
 title: MinuteLearning Privacy Policy
-description: Privacy Policy for the MinuteLearning Android app published by Value Pattern.
+description: Privacy Policy for the MinuteLearning Android app published by Value Pattern Labs.
 permalink: /apps/android-app-minute-learning/privacy-policy/
 ---
 
 # Privacy Policy for MinuteLearning
 
 **Effective date:** September 28, 2026  
-**Publisher:** Value Pattern  
+**Publisher:** Value Pattern Labs  
 **App package:** `com.valuepattern.minutelearning`
 
 This Privacy Policy explains how the MinuteLearning Android app (the **"App"**) accesses, uses, stores and
@@ -29,7 +29,7 @@ The App sends information off the device in three cases only:
 The App keeps the following in its private storage on your device: your chosen interests, learning progress
 and card history (which cards you have seen, answered correctly or missed, and when), streaks, favorites,
 display settings (theme, text size, motion), your daily reminder setting and time, and your analytics choice.
-Value Pattern does not receive this information. The App's backup rules exclude this stored data from Android
+Value Pattern Labs does not receive this information. The App's backup rules exclude this stored data from Android
 backup.
 
 The learning content itself (cards, questions and their sources) is built into the App and does not depend on
@@ -62,7 +62,7 @@ under the retention settings Firebase offers.
 
 ## Card reports
 
-If you tap the flag on a card and send a report, the App sends to a Google Form owned by Value Pattern:
+If you tap the flag on a card and send a report, the App sends to a Google Form owned by Value Pattern Labs:
 
 - the card's identifier, its deck, and the card's visible title or question (up to 100 characters);
 - the reason you picked (Wrong answer, Offensive, Confusing or Other);
@@ -75,12 +75,12 @@ personal information in a note.
 
 ## Feedback
 
-If you send feedback from Settings, the App sends to a Google Form owned by Value Pattern your rating (1 to 5,
+If you send feedback from Settings, the App sends to a Google Form owned by Value Pattern Labs your rating (1 to 5,
 if you chose one), the text you typed (up to 2,000 characters, if any) and the App's version. No name, email
 address or account is attached. Feedback is used only to improve the App. Offline feedback waits on your
 device and is sent later, as with card reports.
 
-Card reports and feedback are stored in Google Forms and Google Sheets under Value Pattern's Google account.
+Card reports and feedback are stored in Google Forms and Google Sheets under Value Pattern Labs' Google account.
 As with any web request, Google receives your device's IP address when a form is submitted and processes it
 under its own policies.
 
@@ -109,7 +109,7 @@ The App does not request location, contacts, camera, microphone, storage or adve
 
 ## Retention and deletion
 
-Value Pattern does not operate an account system for the App. Data on your device stays until you clear the
+Value Pattern Labs does not operate an account system for the App. Data on your device stays until you clear the
 App's storage or uninstall it. Card reports and feedback are kept only as long as they are useful to fix or
 improve the App, and are deleted when no longer needed. Because they carry no name or contact detail, we
 cannot match a report to you unless you tell us what you wrote and when. To ask us to delete a report or
@@ -119,7 +119,7 @@ provides.
 
 ## Sharing
 
-Value Pattern does not sell personal information and does not share it with advertisers. Information is
+Value Pattern Labs does not sell personal information and does not share it with advertisers. Information is
 processed by Google as the provider of Firebase and Google Forms, as described above, and may be disclosed if
 required by law.
 
@@ -130,7 +130,7 @@ subject to the safeguards described in Google's policies.
 
 ## Children's privacy
 
-The App is not directed to children under 13, and Value Pattern does not knowingly collect personal
+The App is not directed to children under 13, and Value Pattern Labs does not knowingly collect personal
 information from children through the App. If you believe a child sent personal information in a card report
 or feedback, contact [support@valuepattern.com](mailto:support@valuepattern.com) and we will delete it.
 

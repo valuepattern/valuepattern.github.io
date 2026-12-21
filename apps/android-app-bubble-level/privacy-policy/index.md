@@ -1,27 +1,27 @@
 ---
 layout: default
 title: Bubble Level Privacy Policy
-description: Privacy Policy for the Bubble Level Android app published by Value Pattern.
+description: Privacy Policy for the Bubble Level Android app published by Value Pattern Labs.
 permalink: /apps/android-app-bubble-level/privacy-policy/
 ---
 
 # Privacy Policy for Bubble Level
 
 **Effective date:** August 3, 2026  
-**Publisher:** Value Pattern  
+**Publisher:** Value Pattern Labs  
 **App package:** `com.valuepattern.bubblelevel`
 
 This Privacy Policy explains how the Bubble Level Android app (the **“App”**) accesses, uses, stores, and shares information. If you have questions, contact us at [support@valuepattern.com](mailto:support@valuepattern.com).
 
 ## Summary
 
-Bubble Level does not require an account and does not send sensor readings, calibration values, settings, or camera images to Value Pattern. Those features are processed on your device. The App does, however, use Google AdMob to display ads and Google’s User Messaging Platform (UMP) to manage applicable privacy choices. Those Google services may collect and share certain device, usage, diagnostic, and advertising data as described below.
+Bubble Level does not require an account and does not send sensor readings, calibration values, settings, or camera images to Value Pattern Labs. Those features are processed on your device. The App does, however, use Google AdMob to display ads and Google’s User Messaging Platform (UMP) to manage applicable privacy choices. Those Google services may collect and share certain device, usage, diagnostic, and advertising data as described below.
 
 ## Information used by App features
 
 ### Motion sensor readings
 
-The App reads available motion and orientation sensors, such as the gravity, rotation-vector, and linear-acceleration sensors, to calculate tilt and render the level. Sensor readings are processed in memory while the App is in use. The App does not save them or transmit them to Value Pattern or Google AdMob.
+The App reads available motion and orientation sensors, such as the gravity, rotation-vector, and linear-acceleration sensors, to calculate tilt and render the level. Sensor readings are processed in memory while the App is in use. The App does not save them or transmit them to Value Pattern Labs or Google AdMob.
 
 ### Camera
 
@@ -29,9 +29,9 @@ If you enable camera passthrough and grant camera permission, the App displays t
 
 ### Settings and calibration
 
-The App stores calibration values and preferences—such as measurement units, viscosity, fill amount, view mode, theme, sound and haptic settings, large-digit mode, and camera-passthrough preference—locally using Android DataStore. The App does not send this information to Value Pattern.
+The App stores calibration values and preferences—such as measurement units, viscosity, fill amount, view mode, theme, sound and haptic settings, large-digit mode, and camera-passthrough preference—locally using Android DataStore. The App does not send this information to Value Pattern Labs.
 
-Android backup is enabled for the App. Depending on your device and Android backup settings, Android may copy locally stored App data to your Google-managed backup and restore it to this or another device. Value Pattern does not receive or control those backups. You can manage device backup from Android settings and review [Google’s privacy policy](https://policies.google.com/privacy) for information about Google’s handling of backup data.
+Android backup is enabled for the App. Depending on your device and Android backup settings, Android may copy locally stored App data to your Google-managed backup and restore it to this or another device. Value Pattern Labs does not receive or control those backups. You can manage device backup from Android settings and review [Google’s privacy policy](https://policies.google.com/privacy) for information about Google’s handling of backup data.
 
 ## Advertising and consent services
 
@@ -65,7 +65,7 @@ You can also:
 - clear the App’s storage in Android settings to remove locally stored App settings, calibration values, and locally stored consent state; or
 - uninstall the App to remove its on-device data, subject to any Android backup retained under your device backup settings.
 
-Value Pattern does not sell personal information for money. Google’s use of information for personalized or cross-context behavioral advertising may be considered “sharing,” “targeted advertising,” or a “sale” under some privacy laws. Use the choices presented by UMP, your Android advertising controls, or Google’s advertising controls to limit that processing where available.
+Value Pattern Labs does not sell personal information for money. Google’s use of information for personalized or cross-context behavioral advertising may be considered “sharing,” “targeted advertising,” or a “sale” under some privacy laws. Use the choices presented by UMP, your Android advertising controls, or Google’s advertising controls to limit that processing where available.
 
 ## Permissions
 
@@ -79,21 +79,21 @@ Motion sensor access does not require a runtime permission on supported Android 
 
 ## Retention and deletion
 
-Value Pattern does not operate an account or backend for the App and therefore has no sensor readings, camera frames, settings, or calibration data to retain or delete from its own systems. Clear the App’s storage or uninstall it to remove this information from the device. To remove a Google-managed Android backup, use your device or Google account backup controls.
+Value Pattern Labs does not operate an account or backend for the App and therefore has no sensor readings, camera frames, settings, or calibration data to retain or delete from its own systems. Clear the App’s storage or uninstall it to remove this information from the device. To remove a Google-managed Android backup, use your device or Google account backup controls.
 
 Google determines how long it retains information collected through AdMob and UMP. Requests concerning that information should be made using the controls and request methods described in [Google’s privacy policy](https://policies.google.com/privacy).
 
 ## International data transfers
 
-Value Pattern does not receive App-feature data. Google may process information collected through AdMob and UMP in countries other than the one where you live, subject to the safeguards described in Google’s policies.
+Value Pattern Labs does not receive App-feature data. Google may process information collected through AdMob and UMP in countries other than the one where you live, subject to the safeguards described in Google’s policies.
 
 ## Children’s privacy
 
-The App is not directed to children under 13, and Value Pattern does not knowingly collect personal information from children through the App. The App’s advertising configuration does not identify users as children or as under the applicable age of consent. If you believe a child has provided personal information through a third-party advertising service, contact us and the applicable service provider.
+The App is not directed to children under 13, and Value Pattern Labs does not knowingly collect personal information from children through the App. The App’s advertising configuration does not identify users as children or as under the applicable age of consent. If you believe a child has provided personal information through a third-party advertising service, contact us and the applicable service provider.
 
 ## Your privacy rights
 
-Depending on where you live, you may have rights regarding personal information, including rights to access, correct, delete, restrict, or object to processing, and to withdraw consent. Because Value Pattern does not receive App-feature data or maintain App accounts, most requests relating to advertising data must be directed to Google or exercised through Google’s and Android’s privacy controls. You may contact us if you need help identifying the appropriate route for a request.
+Depending on where you live, you may have rights regarding personal information, including rights to access, correct, delete, restrict, or object to processing, and to withdraw consent. Because Value Pattern Labs does not receive App-feature data or maintain App accounts, most requests relating to advertising data must be directed to Google or exercised through Google’s and Android’s privacy controls. You may contact us if you need help identifying the appropriate route for a request.
 
 ## Changes to this policy
 
