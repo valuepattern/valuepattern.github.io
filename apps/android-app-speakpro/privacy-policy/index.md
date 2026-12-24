@@ -212,11 +212,16 @@ it off also deletes crash reports not yet sent.
 
 - **Usage statistics:** that you signed up or signed in (and whether with Google or a password), that a speech was
   started, finished and reviewed, its exercise and its length in broad ranges (such as "1 to 3 minutes"), that the
-  free minutes or the month's recording minutes ran out, that the Pro screen was shown and from where in the app, and that Pro
+  free minutes or the month's recording minutes ran out, that the Pro screen was shown and from where in the app,
+  that the sign-in screen was offered and from where in the app, and that Pro
   was bought, with the plan and whether it began with a free trial. Firebase also records Google Play purchases on
   its own: the product, price and currency. Firebase adds an identifier for this installation of the app, the phone's model, Android
   or iOS version, language and country, the app's version, and, on Android, which Google Play listing led to the
   install.
+- **Screens and taps:** which of the app's screens you open, and which buttons, tabs, menu items and chips you tap.
+  Each is recorded under a fixed name written in the app's code, such as "history" or "get_pro". The name can show a
+  choice you tapped, such as an exercise, a difficulty or a plan. It never includes anything you type, or your titles,
+  topics or transcripts.
 - **Crash reports:** what the app was doing when it crashed, the phone's model and state (such as free memory), and
   an identifier for this installation.
 
