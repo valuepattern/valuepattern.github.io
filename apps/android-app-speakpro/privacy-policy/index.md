@@ -7,7 +7,7 @@ permalink: /apps/android-app-speakpro/privacy-policy/
 
 # Privacy Policy for Stage Sensei
 
-**Effective date:** December 20, 2026  
+**Effective date:** December 23, 2026  
 **Publisher:** Value Pattern  
 **App:** `com.valuepattern.speakpro` on Google Play (Android) and the App Store (iPhone)  
 **Contact:** [support@valuepattern.com](mailto:support@valuepattern.com)
@@ -98,21 +98,24 @@ used and the suspension status of the account, if any, for a period of one year,
 the deleted account's daily usage totals until the end of the following calendar month at the latest. This information is used solely for the purposes
 described in this paragraph.
 
-**Device and app integrity.** On Android, when you create an account and each time a recording is submitted for
-analysis, the app requests an integrity verdict from Google Play, and our servers submit that verdict to Google for verification.
-The verdict indicates whether the request originates from an unmodified copy of Stage Sensei installed through Google Play
-on a device that passes Android's integrity checks. We record whether the verification succeeded and, if it did
-not, the category of the failure, in our service logs, which are retained for a few days. If the verification fails
-when an account is created, we also keep the category of the failure with the account, so that accounts made by
-Google's automated test devices don't count toward the limit on free accounts; it is deleted with the account. We may decline requests
-that fail verification.
+**Device and app integrity.** On Android, when you create an account, when you ask for an emailed code and each time a
+recording is submitted for analysis, the app requests an integrity verdict from Google Play, and our servers submit that
+verdict to Google for verification. The verdict indicates whether the request originates from an unmodified copy of
+Stage Sensei installed through Google Play on a device that passes Android's integrity checks. For each verification we
+record whether it succeeded, failed or could not be carried out, the category of any failure, the phone's model, its
+system version, the version of Stage Sensei and the time. We keep these records for 90 days, and delete them earlier if
+you delete your account or your data. The record for an emailed code is not linked to an account or an email address. If
+the verification fails when an account is created, we also keep the category of the failure with the account until it is
+deleted. Free accounts for which it failed share a daily limit on AI analysis, so a new speech may have to wait until the
+next day. This ends once one of the account's recordings passes. We may decline requests that fail verification.
 
 On iPhone, the app uses Apple's App Attest instead: when you create an account and each time a recording is submitted
 for analysis, it proves to our server that the request comes from an unmodified copy of Stage Sensei on a genuine
 Apple device. Our server keeps the key App Attest made for that installation of the app (its public part, a counter,
 Apple's receipt, and when it was first and last used), and which key created each account, so the number of free
 accounts one phone creates can be limited. It keeps the network address a new key came from for two days, to limit
-how many keys one network registers.
+how many keys one network registers. We record the result of each of these checks, and apply the shared daily limit, in
+the same way as on Android.
 
 ## What happens when you practice
 
@@ -232,8 +235,8 @@ We use these service providers to run Stage Sensei, and only for that purpose:
 - **Cloudflare.** It runs our server. Like any web host, it handles your phone's IP address and request details
   to deliver requests and protect against attacks. Its request logs are kept for a few days.
 - **Render.** It hosts our database, which holds your account, transcripts and feedback, in Ohio, United States.
-- **Resend.** It sends the emails with your sign-up or password codes. It receives your email address and the email's
-  text (the code), and sends them through Amazon Web Services in the United States. Resend keeps a copy of each email
+- **Resend.** It sends the emails with your sign-up or password codes, and a notice when Google or Apple sign-in is
+  added to your account. It receives your email address and the email's text (including any code), and sends them through Amazon Web Services in the United States. Resend keeps a copy of each email
   it sent, and whether it was delivered, for 30 days.
 - **Apple.** On iPhone it provides Sign in with Apple, if you choose it; the App Store, which sells and bills the Pro
   subscription and tells our server its status; and App Attest, which verifies that requests come from Stage Sensei
@@ -269,6 +272,7 @@ day.
 - **Email codes:** until used, or up to one day after they expire (15 minutes after they are sent). **Copies of the
   emails at Resend:** 30 days.
 - **Rate-limit counts:** up to one day. **The network address a new App Attest key came from (iPhone):** two days.
+- **Results of app and device checks:** 90 days.
 - **A transcript kept so a repeated upload isn't charged twice:** 24 hours.
 - **An App Attest key (iPhone):** until no account was created with it and it hasn't been used for a year.
 - **Daily usage totals:** linked to your account until you delete it, then kept without it.
