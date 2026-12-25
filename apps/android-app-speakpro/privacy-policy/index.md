@@ -7,7 +7,7 @@ permalink: /apps/android-app-speakpro/privacy-policy/
 
 # Privacy Policy for Stage Sensei
 
-**Effective date:** December 23, 2026  
+**Effective date:** December 25, 2026  
 **Publisher:** Value Pattern  
 **App:** `com.valuepattern.speakpro` on Google Play (Android) and the App Store (iPhone)  
 **Contact:** [support@valuepattern.com](mailto:support@valuepattern.com)
@@ -129,6 +129,9 @@ Settings. When you sign in, the app brings back from our server each of your spe
 exercise, language, length, score, title, transcript, feedback, the measurements behind the voice lanes, and whether
 you marked it as a favorite. Recordings are not brought back. Searching your speeches for words happens on the phone,
 in the transcripts stored there; nothing is sent.
+On Android, practice reminders are planned on the phone itself. For that the app remembers, only on the phone, the time
+of day you last opened it, how many reminders it has shown and whether you want them. The reminders end for good when
+you finish your first speech.
 
 **Sent for review.** When a speech is analyzed, the app sends our server:
 
@@ -213,8 +216,9 @@ it off also deletes crash reports not yet sent.
 - **Usage statistics:** that you signed up or signed in (and whether with Google or a password), that a speech was
   started, finished and reviewed, its exercise and its length in broad ranges (such as "1 to 3 minutes"), that the
   free minutes or the month's recording minutes ran out, that the Pro screen was shown and from where in the app,
-  that the sign-in screen was offered and from where in the app, and that Pro
-  was bought, with the plan and whether it began with a free trial. Firebase also records Google Play purchases on
+  that the sign-in screen was offered and from where in the app, that a practice reminder was shown or opened and which
+  of the seven it was, whether you allowed notifications when the app asked, and that Pro was bought, with the plan and
+  whether it began with a free trial. Firebase also records Google Play purchases on
   its own: the product, price and currency. Firebase adds an identifier for this installation of the app, the phone's model, Android
   or iOS version, language and country, the app's version, and, on Android, which Google Play listing led to the
   install.
@@ -329,10 +333,15 @@ Reviews still finish if you leave the app, through iOS's background transfers, w
 On Android:
 
 - **Microphone:** to record your speeches. It is used only while you practice.
+- **Notifications (Android 13 and later):** to remind you to practice, if you say yes. Until you finish your first
+  speech, Stage Sensei can show one interview question a day, seven at most. It asks for this permission only when you
+  tap **Remind me** on the Practice screen or turn on **Practice reminders** in Settings. On Android 12 and earlier,
+  where apps may show notifications without asking, the reminders are on until you turn them off with **Stop
+  reminders** on a reminder, in Settings, or in Android's settings.
 - **Google Play billing:** to buy Pro and restore a purchase.
 - **Internet and network state:** to send speeches for review and to know when the network is available.
 - **Keep the phone awake, and start after a restart:** so a review started just before you left the app, or
-  before the phone restarted, can still finish.
+  before the phone restarted, can still finish, and so a practice reminder still comes on its day.
 - **Vibration:** for the timing cues during a speech.
 - **Install referrer:** added by Firebase, to tell which Google Play listing or campaign led to the install.
 - **Biometrics:** listed by Google's sign-in library, which Android uses for saved passwords and passkeys. Stage Sensei
