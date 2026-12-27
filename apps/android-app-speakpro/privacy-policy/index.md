@@ -7,7 +7,7 @@ permalink: /apps/android-app-speakpro/privacy-policy/
 
 # Privacy Policy for Stage Sensei
 
-**Effective date:** December 25, 2026  
+**Effective date:** December 27, 2026  
 **Publisher:** Value Pattern  
 **App:** `com.valuepattern.speakpro` on Google Play (Android) and the App Store (iPhone)  
 **Contact:** [support@valuepattern.com](mailto:support@valuepattern.com)
@@ -126,7 +126,7 @@ Recordings, transcripts, scores and history are stored in the app's private stor
 backup and iCloud backup, and from transfers to a new phone. On iPhone, iOS also keeps them encrypted after a restart until
 the phone is first unlocked. You can have recordings deleted automatically after analysis in
 Settings. When you sign in, the app brings back from our server each of your speeches with its review: its date,
-exercise, language, length, score, title, transcript, feedback, the measurements behind the voice lanes, and whether
+exercise, language, length, score, title, transcript, feedback, the measurements behind the voice charts, and whether
 you marked it as a favorite. Recordings are not brought back. Searching your speeches for words happens on the phone,
 in the transcripts stored there; nothing is sent.
 On Android, practice reminders are planned on the phone itself. For that the app remembers, only on the phone, the time
@@ -141,7 +141,7 @@ you finish your first speech.
 - the exercise, topic or title, the speech's language and its length;
 - after the review, the score out of 100 the app worked out from the feedback;
 - the speech's whole review as the app shows it (its title, transcript, feedback, scores, markers and the measurements
-  behind the voice lanes, but not the recording), each time it changes, so a new install can show it again.
+  behind the voice charts, but not the recording), each time it changes, so a new install can show it again.
 
 For a negotiation it sends each spoken turn, the scenario you chose and its difficulty.
 
@@ -296,17 +296,26 @@ day.
 In a speech's menu, **Delete speech** deletes that speech from your phone, with its recording, and its transcript,
 feedback, score, review and AI request records from our server, right away.
 
-In the app, under **Settings › Your data**:
+In the app, under **Settings › Your data**, on Android from version 1.1.10:
 
-- **Delete my data on the server** deletes every transcript, all feedback, every score, every stored review and
-  every AI request record for your account right away, together with your account's encryption key, so a new install
-  has nothing to bring back. Your account stays.
+- **Delete recordings** deletes every recording from your phone. Your transcripts, feedback and scores stay.
+- **Delete all my speeches** deletes every speech from your phone, with its recording. If you are signed in, it also
+  deletes every transcript, all feedback, every score, every stored review and every AI request record for your account
+  from our server right away, together with your account's encryption key, so a new install has nothing to bring back.
+  Your account stays.
+
+On iPhone, and on Android before version 1.1.10:
+
+- **Delete my data on the server** deletes the same things from our server right away. Your speeches on the phone and
+  your account stay.
+- **Delete my speeches from this phone** removes your speeches and recordings from the phone. What our server
+  keeps stays there, so the app can bring your speeches back.
+
+On both:
+
 - **Delete account** deletes your account and everything our server holds for it right away, and signs you out on
   every phone. If you signed in with Apple, it also tells Apple to end Stage Sensei's access. It doesn't cancel a Pro
   subscription; cancel that in Google Play or the App Store first.
-- **Delete my speeches from this phone** removes your speeches and recordings from the phone. What our server
-  keeps stays there, so the app can bring your speeches back; to remove it there too, use
-  **Delete my data on the server**.
 
 You can also delete your account without the app; see
 [Delete your Stage Sensei account](/apps/android-app-speakpro/delete-account/).

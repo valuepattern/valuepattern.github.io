@@ -23,7 +23,8 @@ Subscriptions**, or with **Manage subscription** in Stage Sensei's Settings.
 3. Confirm. The account is deleted right away and you are signed out on every device. If you signed in with Apple,
    Stage Sensei's access to your Apple Account ends too.
 
-To keep your account but remove what our server holds, tap **Delete my data on the server** instead.
+To keep your account but remove what our server holds, tap **Delete all my speeches** instead. It also removes them from
+your phone. On iPhone, and on Android before version 1.1.10, tap **Delete my data on the server**.
 
 ## Without the app
 
@@ -40,7 +41,7 @@ Email [support@valuepattern.com](mailto:support@valuepattern.com?subject=Delete%
   your account, and is deleted from our server once no account was created with it and it hasn't been used for a
   year.
 
-Recordings are never stored on our server, so there are none to delete. Speeches and recordings kept on your phone are not touched; remove them in the app with **Delete my speeches from this phone**, or by uninstalling Stage Sensei.
+Recordings are never stored on our server, so there are none to delete. Speeches and recordings kept on your phone are not touched; remove them in the app with **Delete all my speeches** (**Delete my speeches from this phone** on iPhone and on Android before version 1.1.10), or by uninstalling Stage Sensei.
 
 ## What is kept
 
